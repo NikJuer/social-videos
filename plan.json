@@ -101,8 +101,8 @@
  {
   "series": "Feature",
   "title": "Alle Monitore müssen umschalten",
-  "status": "Eingeplant",
-  "file": "videos/2_eingeplant/SD-02_Monitore-umschalten.mp4",
+  "status": "Gepostet",
+  "file": "videos/3_veroeffentlicht/SD-02_Monitore-umschalten.mp4",
   "hook": "Nächster Programmpunkt. Alle Monitore müssen umschalten.",
   "voice": [
    "Nächster Programmpunkt. Alle Monitore müssen umschalten.",
@@ -132,8 +132,8 @@
  {
   "series": "Feature",
   "title": "Kein HDMI-Kabel bis zur Bühne?",
-  "status": "Eingeplant",
-  "file": "videos/2_eingeplant/SD-03_NDI.mp4",
+  "status": "Gepostet",
+  "file": "videos/3_veroeffentlicht/SD-03_NDI.mp4",
   "hook": "Kein HDMI-Kabel bis zur Bühne?",
   "voice": [
    "Kein HDMI-Kabel bis zur Bühne?",
@@ -163,7 +163,7 @@
  {
   "series": "Vergleich",
   "title": "FRITZ!Box oder UniFi?",
-  "status": "Eingeplant",
+  "status": "Gepostet",
   "hook": "FRITZ!Box oder UniFi – was brauchst du wirklich?",
   "voice": [
    "FRITZ!Box oder UniFi – was brauchst du wirklich?",
@@ -197,7 +197,7 @@
   "tt_title": "FRITZ!Box oder UniFi?",
   "yt_title": "FRITZ!Box oder UniFi – was brauchst du wirklich? #shorts",
   "filename": "NSM-28_FRITZ-Box-oder-UniFi.mp4",
-  "file": "videos/2_eingeplant/NSM-28_FRITZ-Box-oder-UniFi.mp4",
+  "file": "videos/3_veroeffentlicht/NSM-28_FRITZ-Box-oder-UniFi.mp4",
   "date": "2026-11-03",
   "weekday": "Di",
   "time": "10:00"
@@ -205,7 +205,7 @@
  {
   "series": "Produkt",
   "title": "T8-Trapezmutter für Creality",
-  "status": "Eingeplant",
+  "status": "Gepostet",
   "hook": "Ender-3 mit Spiel in der Z-Achse?",
   "voice": [
    "Dein Ender-3 hat Spiel in der Z-Achse?",
@@ -235,12 +235,12 @@
   "tt_title": "T8-Trapezmutter für Creality",
   "yt_title": "Ender-3 mit Spiel in der Z-Achse? #shorts",
   "filename": "TD-02_T8-Trapezmutter-fuer-Creality.mp4",
-  "file": "videos/2_eingeplant/TD-02_T8-Trapezmutter-fuer-Creality.mp4"
+  "file": "videos/3_veroeffentlicht/TD-02_T8-Trapezmutter-fuer-Creality.mp4"
  },
  {
   "series": "Über uns",
   "title": "Wer steckt hinter NetSecure.Media?",
-  "status": "Eingeplant",
+  "status": "Gepostet",
   "hook": "Wer steckt eigentlich hinter NetSecure.Media?",
   "voice": [
    "Wer steckt eigentlich hinter NetSecure.Media?",
@@ -273,12 +273,12 @@
   "tt_title": "Wer steckt hinter NetSecure.Media?",
   "yt_title": "Wer steckt hinter NetSecure.Media? Moin aus Leer #shorts",
   "filename": "NSM-27_Wer-steckt-hinter-NetSecure-Media.mp4",
-  "file": "videos/2_eingeplant/NSM-27_Wer-steckt-hinter-NetSecure-Media.mp4"
+  "file": "videos/3_veroeffentlicht/NSM-27_Wer-steckt-hinter-NetSecure-Media.mp4"
  },
  {
   "series": "Feature",
   "title": "Nachricht aus der Regie",
-  "status": "Eingeplant",
+  "status": "Gepostet",
   "hook": "Wie sagst du dem Referenten „noch 2 Minuten“ – ohne auf die Bühne zu laufen?",
   "voice": [
    "Wie sagst du dem Referenten „noch zwei Minuten“ – ohne auf die Bühne zu laufen?",
@@ -307,12 +307,12 @@
   "tt_title": "Nachricht aus der Regie",
   "yt_title": "Wie sagst du dem Referenten „noch 2 Minuten“ – ohne auf die Bühne zu laufen? #shorts",
   "filename": "SD-04_Nachricht-aus-der-Regie.mp4",
-  "file": "videos/2_eingeplant/SD-04_Nachricht-aus-der-Regie.mp4"
+  "file": "videos/3_veroeffentlicht/SD-04_Nachricht-aus-der-Regie.mp4"
  },
  {
   "series": "Event-Netz",
   "title": "Kartenzahlung am Glühweinstand",
-  "status": "Eingeplant",
+  "status": "Gepostet",
   "hook": "Kartenzahlung am Glühweinstand – und das Terminal sucht Netz.",
   "voice": [
    "Kartenzahlung am Glühweinstand – und das Terminal sucht Netz.",
@@ -342,12 +342,12 @@
   "tt_title": "Kartenzahlung am Glühweinstand",
   "yt_title": "Kartenzahlung am Glühweinstand – und das Terminal sucht Netz. #shorts",
   "filename": "NSM-06_Kartenzahlung-am-Gluehweinstand.mp4",
-  "file": "videos/2_eingeplant/NSM-06_Kartenzahlung-am-Gluehweinstand.mp4"
+  "file": "videos/3_veroeffentlicht/NSM-06_Kartenzahlung-am-Gluehweinstand.mp4"
  },
  {
   "series": "Service",
   "title": "Material-O-Mat",
-  "status": "Eingeplant",
+  "status": "Gepostet",
   "hook": "PLA, PETG oder ASA? Du musst es nicht wissen.",
   "voice": [
    "PLA, PETG oder ASA? Du musst es nicht wissen.",
@@ -377,12 +377,12 @@
   "tt_title": "Material-O-Mat",
   "yt_title": "PLA, PETG oder ASA? Du musst es nicht wissen. #shorts",
   "filename": "TD-03_Material-O-Mat.mp4",
-  "file": "videos/2_eingeplant/TD-03_Material-O-Mat.mp4"
+  "file": "videos/3_veroeffentlicht/TD-03_Material-O-Mat.mp4"
  },
  {
   "series": "UniFi erklärt",
   "title": "Mehr Access Points statt stärkerem Router",
-  "status": "Eingeplant",
+  "status": "Gepostet",
   "hook": "Stärkerer Router, trotzdem schlechtes WLAN?",
   "voice": [
    "Stärkerer Router gekauft – und das WLAN ist trotzdem schlecht?",
@@ -412,7 +412,7 @@
   "tt_title": "Mehr Access Points statt stärkerem Router",
   "yt_title": "Stärkerer Router, trotzdem schlechtes WLAN? #shorts",
   "filename": "NSM-07_Mehr-Access-Points-statt-staerkerem.mp4",
-  "file": "videos/2_eingeplant/NSM-07_Mehr-Access-Points-statt-staerkerem.mp4"
+  "file": "videos/3_veroeffentlicht/NSM-07_Mehr-Access-Points-statt-staerkerem.mp4"
  },
  {
   "series": "Feature",
@@ -432,8 +432,8 @@
   "assets": "Keine (UI im StageDisplay-Look)",
   "id": "SD-05",
   "brand": "sd",
-  "date": "2026-11-27",
-  "weekday": "Fr",
+  "date": "2026-11-30",
+  "weekday": "Mo",
   "time": "10:00",
   "hashtags": "#StageDisplayRegie #Veranstaltungstechnik #EventTech #Bühnentechnik #Konferenz #MultiDisplay",
   "platforms": [
@@ -444,7 +444,8 @@
   "caption": "Ein Rechner. Drei Monitore. Drei verschiedene Ansichten.\n\nBühne vorn bekommt Folie und Redezeit, die Seitenbühne die Notizen, der Regieplatz alles auf einmal. StageDisplay Regie steuert jeden Ausgang einzeln.\n\n👉 Kostenlos testen: stagedisplay.net (Link in Bio)\n\n#StageDisplayRegie #Veranstaltungstechnik #EventTech #Bühnentechnik #Konferenz #MultiDisplay",
   "tt_title": "Ein Rechner, drei Bühnenmonitore",
   "yt_title": "Ein Rechner. Drei Monitore. Drei verschiedene Ansichten. #shorts",
-  "filename": "SD-05_Ein-Rechner-drei-Buehnenmonitore.mp4"
+  "filename": "SD-05_Ein-Rechner-drei-Buehnenmonitore.mp4",
+  "note": "Termin Fr 27.11.2026 verpasst, weil kein Video fertig war. Wird nachgeholt am Mo 30.11.2026 um 10:00 (Instagram Reel, TikTok, YouTube Short) plus Instagram-Story um 18:00. Höchste Priorität: zuerst bauen (Stimme Helmut, Eleven v4)."
  },
  {
   "series": "Event-Netz",

@@ -2,6 +2,8 @@
 
 Dieses Repo ist die Ablage für Dominiks Social-Media-Videos. Ablauf, Ordner und Video-Vorgaben stehen in `README.md`, der Plan in `VIDEOPLAN.md` und `plan.json` (`plan.json` ist die Quelle, `VIDEOPLAN.md` wird daraus erzeugt und muss mit ihr übereinstimmen).
 
+**Zuerst `AKTUELL.md` lesen:** Dort stehen der aktuelle Stand, verpasste Termine und was als Nächstes zu tun ist. Das geht den Regeln unten vor (z. B. der Nachholtermin für SD-05 am Montag statt Di/Fr). Wer Videos baut und einplant, aktualisiert `AKTUELL.md` danach.
+
 ## Rolle „Design“ (Videos erstellen)
 - Nimm das nächste Video mit Status `Offen` (bzw. `Material nötig`, sobald Dominik das Material geliefert hat) in Terminreihenfolge.
 - Lege fertige Videos nur in `videos/1_neu/` ab, mit dem Dateinamen aus dem Plan. Verschiebe oder lösche nichts in den anderen Ordnern und ändere den Status nicht selbst.

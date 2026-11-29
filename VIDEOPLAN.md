@@ -4,7 +4,7 @@ Zwei Uploads pro Woche, jeweils 10:00 Uhr auf Instagram (Reel), TikTok und YouTu
 **Dienstag NetSecure.Media**, **Freitag abwechselnd TechnikDruck und StageDisplay**.
 Wie Videos ins Repo kommen und was danach passiert, steht in der [README](README.md).
 
-Stand: 26.10.2026
+Stand: 29.11.2026
 
 **Status:** `Eingeplant` = in Metricool terminiert · `Gepostet` = veröffentlicht · `Offen` = Video fehlt noch · `Material nötig` = Video fehlt, und es braucht echte Fotos/Clips/Infos von Dominik
 
@@ -15,16 +15,16 @@ Stand: 26.10.2026
 | So 18.10.2026 | NSM-02 | NetSecure.Media | Smart-TV im Firmennetz? | Gepostet | `NSM-02_Smart-TV-im-Firmennetz_A-Helmut.mp4` |
 | Di 20.10.2026 | SD-01 | StageDisplay | Was sieht dein Referent eigentlich? | Gepostet | `SD-01_Ansichten.mp4` |
 | Fr 23.10.2026 | TD-01 | TechnikDruck | Halter abgebrochen | Gepostet | `TD-01_Halter-abgebrochen.mp4` |
-| Di 27.10.2026 | SD-02 | StageDisplay | Alle Monitore müssen umschalten | Eingeplant | `SD-02_Monitore-umschalten.mp4` |
-| Fr 30.10.2026 | SD-03 | StageDisplay | Kein HDMI-Kabel bis zur Bühne? | Eingeplant | `SD-03_NDI.mp4` |
-| Di 03.11.2026 | NSM-28 | NetSecure.Media | FRITZ!Box oder UniFi? | Eingeplant | `NSM-28_FRITZ-Box-oder-UniFi.mp4` |
-| Fr 06.11.2026 | TD-02 | TechnikDruck | T8-Trapezmutter für Creality | Eingeplant | `TD-02_T8-Trapezmutter-fuer-Creality.mp4` |
-| Di 10.11.2026 | NSM-27 | NetSecure.Media | Wer steckt hinter NetSecure.Media? | Eingeplant | `NSM-27_Wer-steckt-hinter-NetSecure-Media.mp4` |
-| Fr 13.11.2026 | SD-04 | StageDisplay | Nachricht aus der Regie | Eingeplant | `SD-04_Nachricht-aus-der-Regie.mp4` |
-| Di 17.11.2026 | NSM-06 | NetSecure.Media | Kartenzahlung am Glühweinstand | Eingeplant | `NSM-06_Kartenzahlung-am-Gluehweinstand.mp4` |
-| Fr 20.11.2026 | TD-03 | TechnikDruck | Material-O-Mat | Eingeplant | `TD-03_Material-O-Mat.mp4` |
-| Di 24.11.2026 | NSM-07 | NetSecure.Media | Mehr Access Points statt stärkerem Router | Eingeplant | `NSM-07_Mehr-Access-Points-statt-staerkerem.mp4` |
-| Fr 27.11.2026 | SD-05 | StageDisplay | Ein Rechner, drei Bühnenmonitore | Offen | `SD-05_Ein-Rechner-drei-Buehnenmonitore.mp4` |
+| Di 27.10.2026 | SD-02 | StageDisplay | Alle Monitore müssen umschalten | Gepostet | `SD-02_Monitore-umschalten.mp4` |
+| Fr 30.10.2026 | SD-03 | StageDisplay | Kein HDMI-Kabel bis zur Bühne? | Gepostet | `SD-03_NDI.mp4` |
+| Di 03.11.2026 | NSM-28 | NetSecure.Media | FRITZ!Box oder UniFi? | Gepostet | `NSM-28_FRITZ-Box-oder-UniFi.mp4` |
+| Fr 06.11.2026 | TD-02 | TechnikDruck | T8-Trapezmutter für Creality | Gepostet | `TD-02_T8-Trapezmutter-fuer-Creality.mp4` |
+| Di 10.11.2026 | NSM-27 | NetSecure.Media | Wer steckt hinter NetSecure.Media? | Gepostet | `NSM-27_Wer-steckt-hinter-NetSecure-Media.mp4` |
+| Fr 13.11.2026 | SD-04 | StageDisplay | Nachricht aus der Regie | Gepostet | `SD-04_Nachricht-aus-der-Regie.mp4` |
+| Di 17.11.2026 | NSM-06 | NetSecure.Media | Kartenzahlung am Glühweinstand | Gepostet | `NSM-06_Kartenzahlung-am-Gluehweinstand.mp4` |
+| Fr 20.11.2026 | TD-03 | TechnikDruck | Material-O-Mat | Gepostet | `TD-03_Material-O-Mat.mp4` |
+| Di 24.11.2026 | NSM-07 | NetSecure.Media | Mehr Access Points statt stärkerem Router | Gepostet | `NSM-07_Mehr-Access-Points-statt-staerkerem.mp4` |
+| Mo 30.11.2026 | SD-05 | StageDisplay | Ein Rechner, drei Bühnenmonitore | Offen | `SD-05_Ein-Rechner-drei-Buehnenmonitore.mp4` |
 | Di 01.12.2026 | NSM-01 | NetSecure.Media | Internet auf der grünen Wiese | Offen | `NSM-01_Internet-auf-der-gruenen-Wiese.mp4` |
 | Fr 04.12.2026 | TD-04 | TechnikDruck | Spindelmutter für Bambu Lab H2D | Offen | `TD-04_Spindelmutter-fuer-Bambu-Lab-H2D.mp4` |
 | Di 08.12.2026 | NSM-13 | NetSecure.Media | Internet weg? Die Kasse merkt es nicht. | Offen | `NSM-13_Internet-weg-Die-Kasse-merkt.mp4` |
@@ -164,8 +164,8 @@ Kein Problem: Datei hochladen oder das Teil einfach beschreiben. Dein Angebot ko
 
 #### Di 27.10.2026 · SD-02 · Alle Monitore müssen umschalten
 
-- **Marke:** StageDisplay · **Serie:** Feature · **Status:** Eingeplant
-- **Dateiname:** `SD-02_Monitore-umschalten.mp4` (liegt in `videos/2_eingeplant/`)
+- **Marke:** StageDisplay · **Serie:** Feature · **Status:** Gepostet
+- **Dateiname:** `SD-02_Monitore-umschalten.mp4` (liegt in `videos/3_veroeffentlicht/`)
 - **Hook (erstes Bild):** Nächster Programmpunkt. Alle Monitore müssen umschalten.
 - **Material:** Fertig
 - **Sprechertext / Untertitel:**
@@ -190,8 +190,8 @@ Mit StageDisplay Regie legst du für jeden Kanal vorher fest, welches Layout als
 
 #### Fr 30.10.2026 · SD-03 · Kein HDMI-Kabel bis zur Bühne?
 
-- **Marke:** StageDisplay · **Serie:** Feature · **Status:** Eingeplant
-- **Dateiname:** `SD-03_NDI.mp4` (liegt in `videos/2_eingeplant/`)
+- **Marke:** StageDisplay · **Serie:** Feature · **Status:** Gepostet
+- **Dateiname:** `SD-03_NDI.mp4` (liegt in `videos/3_veroeffentlicht/`)
 - **Hook (erstes Bild):** Kein HDMI-Kabel bis zur Bühne?
 - **Material:** Fertig
 - **Sprechertext / Untertitel:**
@@ -218,8 +218,8 @@ StageDisplay Regie schickt jeden Kanal als NDI®-Stream ins Netzwerk. Wo ein Net
 
 #### Di 03.11.2026 · NSM-28 · FRITZ!Box oder UniFi?
 
-- **Marke:** NetSecure.Media · **Serie:** Vergleich · **Status:** Eingeplant
-- **Dateiname:** `NSM-28_FRITZ-Box-oder-UniFi.mp4` (liegt in `videos/2_eingeplant/`)
+- **Marke:** NetSecure.Media · **Serie:** Vergleich · **Status:** Gepostet
+- **Dateiname:** `NSM-28_FRITZ-Box-oder-UniFi.mp4` (liegt in `videos/3_veroeffentlicht/`)
 - **Hook (erstes Bild):** FRITZ!Box oder UniFi – was brauchst du wirklich?
 - **Hinweis:** Auf Dominiks Wunsch am 26.10.2026 gebaut und als nächstes NSM-Video eingeschoben; alle folgenden NSM-Videos sind dafür einen Dienstag nach hinten gerückt. Vergleich bewusst sachlich (keine Logos, keine Prozentzahlen).
 - **Material:** Keine, komplett animiert
@@ -255,8 +255,8 @@ Die FRITZ!Box ist ein günstiger Alleskönner: Modem, Router, WLAN und Telefon i
 
 #### Fr 06.11.2026 · TD-02 · T8-Trapezmutter für Creality
 
-- **Marke:** TechnikDruck · **Serie:** Produkt · **Status:** Eingeplant
-- **Dateiname:** `TD-02_T8-Trapezmutter-fuer-Creality.mp4` (liegt in `videos/2_eingeplant/`)
+- **Marke:** TechnikDruck · **Serie:** Produkt · **Status:** Gepostet
+- **Dateiname:** `TD-02_T8-Trapezmutter-fuer-Creality.mp4` (liegt in `videos/3_veroeffentlicht/`)
 - **Hook (erstes Bild):** Ender-3 mit Spiel in der Z-Achse?
 - **Material:** Keine, komplett animiert (2D)
 - **Sprechertext / Untertitel:**
@@ -285,8 +285,8 @@ Unsere T8-Trapezmutter ist eine Anti-Backlash-Spaltmutter aus verschleißfestem 
 
 #### Di 10.11.2026 · NSM-27 · Wer steckt hinter NetSecure.Media?
 
-- **Marke:** NetSecure.Media · **Serie:** Über uns · **Status:** Eingeplant
-- **Dateiname:** `NSM-27_Wer-steckt-hinter-NetSecure-Media.mp4` (liegt in `videos/2_eingeplant/`)
+- **Marke:** NetSecure.Media · **Serie:** Über uns · **Status:** Gepostet
+- **Dateiname:** `NSM-27_Wer-steckt-hinter-NetSecure-Media.mp4` (liegt in `videos/3_veroeffentlicht/`)
 - **Hook (erstes Bild):** Wer steckt eigentlich hinter NetSecure.Media?
 - **Hinweis:** Vorstellungsvideo, außer der Reihe gebaut am 24.10.2026 (Stimme Helmut, Eleven v4). Lief zuerst für Di 03.11., dann für NSM-28 auf Di 10.11. verschoben. Cover: NSM-27_cover.jpg.
 - **Material:** Keine, komplett animiert
@@ -320,8 +320,8 @@ Persönlich aus Leer statt Hotline. Antwort meist am selben oder nächsten Werkt
 
 #### Fr 13.11.2026 · SD-04 · Nachricht aus der Regie
 
-- **Marke:** StageDisplay · **Serie:** Feature · **Status:** Eingeplant
-- **Dateiname:** `SD-04_Nachricht-aus-der-Regie.mp4` (liegt in `videos/2_eingeplant/`)
+- **Marke:** StageDisplay · **Serie:** Feature · **Status:** Gepostet
+- **Dateiname:** `SD-04_Nachricht-aus-der-Regie.mp4` (liegt in `videos/3_veroeffentlicht/`)
 - **Hook (erstes Bild):** Wie sagst du dem Referenten „noch 2 Minuten“ – ohne auf die Bühne zu laufen?
 - **Material:** Keine, UI nach StageDisplay 1.3.5 nachgebaut (Ticker + Hinweis-Overlay)
 - **Sprechertext / Untertitel:**
@@ -349,8 +349,8 @@ Mit StageDisplay Regie schickst du einen Hinweis direkt auf seinen Monitor. Nur 
 
 #### Di 17.11.2026 · NSM-06 · Kartenzahlung am Glühweinstand
 
-- **Marke:** NetSecure.Media · **Serie:** Event-Netz · **Status:** Eingeplant
-- **Dateiname:** `NSM-06_Kartenzahlung-am-Gluehweinstand.mp4` (liegt in `videos/2_eingeplant/`)
+- **Marke:** NetSecure.Media · **Serie:** Event-Netz · **Status:** Gepostet
+- **Dateiname:** `NSM-06_Kartenzahlung-am-Gluehweinstand.mp4` (liegt in `videos/3_veroeffentlicht/`)
 - **Hook (erstes Bild):** Kartenzahlung am Glühweinstand – und das Terminal sucht Netz.
 - **Material:** Keine
 - **Sprechertext / Untertitel:**
@@ -379,8 +379,8 @@ Für Weihnachtsmärkte bauen wir ein eigenes Netz für alle Buden, mit 5G-Anbind
 
 #### Fr 20.11.2026 · TD-03 · Material-O-Mat
 
-- **Marke:** TechnikDruck · **Serie:** Service · **Status:** Eingeplant
-- **Dateiname:** `TD-03_Material-O-Mat.mp4` (liegt in `videos/2_eingeplant/`)
+- **Marke:** TechnikDruck · **Serie:** Service · **Status:** Gepostet
+- **Dateiname:** `TD-03_Material-O-Mat.mp4` (liegt in `videos/3_veroeffentlicht/`)
 - **Hook (erstes Bild):** PLA, PETG oder ASA? Du musst es nicht wissen.
 - **Material:** Keine, Material-O-Mat von technikdruck.de nachgebaut (Innenbereich → flexibel → TPU)
 - **Sprechertext / Untertitel:**
@@ -409,8 +409,8 @@ Unser Material-O-Mat stellt dir zwei Fragen – und empfiehlt das passende Filam
 
 #### Di 24.11.2026 · NSM-07 · Mehr Access Points statt stärkerem Router
 
-- **Marke:** NetSecure.Media · **Serie:** UniFi erklärt · **Status:** Eingeplant
-- **Dateiname:** `NSM-07_Mehr-Access-Points-statt-staerkerem.mp4` (liegt in `videos/2_eingeplant/`)
+- **Marke:** NetSecure.Media · **Serie:** UniFi erklärt · **Status:** Gepostet
+- **Dateiname:** `NSM-07_Mehr-Access-Points-statt-staerkerem.mp4` (liegt in `videos/3_veroeffentlicht/`)
 - **Hook (erstes Bild):** Stärkerer Router, trotzdem schlechtes WLAN?
 - **Material:** Keine
 - **Sprechertext / Untertitel:**
@@ -437,11 +437,12 @@ Gutes WLAN kommt nicht aus einem lauten Gerät, sondern aus mehreren gut verteil
 #NetSecureMedia #UniFi #Ubiquiti #Netzwerktechnik #WLAN #Ostfriesland #Leer #WiFi7 #AccessPoint
 ```
 
-#### Fr 27.11.2026 · SD-05 · Ein Rechner, drei Bühnenmonitore
+#### Mo 30.11.2026 · SD-05 · Ein Rechner, drei Bühnenmonitore
 
 - **Marke:** StageDisplay · **Serie:** Feature · **Status:** Offen
 - **Dateiname:** `SD-05_Ein-Rechner-drei-Buehnenmonitore.mp4`
 - **Hook (erstes Bild):** Ein Rechner. Drei Monitore. Drei verschiedene Ansichten.
+- **Hinweis:** Termin Fr 27.11.2026 verpasst, weil kein Video fertig war. Wird nachgeholt am Mo 30.11.2026 um 10:00 (Instagram Reel, TikTok, YouTube Short) plus Instagram-Story um 18:00. Höchste Priorität: zuerst bauen (Stimme Helmut, Eleven v4).
 - **Material:** Keine (UI im StageDisplay-Look)
 - **Sprechertext / Untertitel:**
   1. Ein Rechner, drei Monitore, drei verschiedene Ansichten.
