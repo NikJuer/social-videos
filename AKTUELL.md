@@ -7,9 +7,9 @@
 | Mo 30.11. **18:00** (Story 20:00) | SD-05 | Ein Rechner, drei Bühnenmonitore | Nachholtermin für den verpassten Fr 27.11.; erst am Nachmittag fertig, daher 18:00 statt 10:00 |
 | Di 01.12. 10:00 | NSM-01 | Internet auf der grünen Wiese | Auf Dominiks Hinweis komplett neu: Tausende Menschen, Mobilfunk überlastet → wir bauen vor Ort auf, Absprache mit Netzbetreibern, WLAN für Team & Gäste, Social-Media-Reichweite. Wichtiges Akquise-Video. |
 | Fr 04.12. 10:00 | TD-04 | Spindelmutter für Bambu Lab H2D | Neu: Aufhänger „Heizbett hängt schief“. Material (iglidur) nur noch klein im Bild und in der Caption. |
-| Di 08.12. 10:00 | NSM-13 | Internet weg? Die Kasse merkt es nicht. | „UniFi 5G Backup“ ist kein Produktname → allgemein „5G-Backup von UniFi“ |
+| Di 08.12. 10:00 | NSM-13 | Internet weg? Die Kasse merkt es nicht. | Neu: „professioneller Ausfallschutz“ – kein Produktname (sonst richten Kunden es selbst ein) |
 | Fr 11.12. 10:00 | SD-11 | Die Weihnachtsrede läuft zu lang | Redezeit-Ampel exakt wie in StageDisplay 1.3.5 |
-| Di 15.12. 10:00 | NSM-08 | Warum Repeater bremsen | Hook als Frage, „viele Repeater“ statt pauschal; erklärt das Warum, grenzt sich von NSM-28 ab |
+| Di 15.12. 10:00 | NSM-08 | Repeater oder Access Point? | Neu: der echte Unterschied (Anbindung, Platzierung, Zusammenspiel/Roaming/Gästenetz) statt „halbiert dein WLAN“ |
 
 Vorlauf damit bis 15.12. (gut zwei Wochen).
 
@@ -27,6 +27,9 @@ Vorlauf damit bis 15.12. (gut zwei Wochen).
 - **Realistischer darstellen**, wo es um echte Einsätze geht (Events, Läden): Szenen mit Menschen/Orten statt nur Symbolen. Event-Netze: immer „wir bauen vor Ort auf“, nicht „vorkonfiguriert übergeben“.
 - **Produktvideos (TechnikDruck):** mit dem Problem/Symptom einsteigen, das der Kunde sieht. Materialnamen nicht sprechen, nur im Bild/der Caption.
 - **Fakten vorsichtig formulieren** (keine Pauschalaussagen, keine erfundenen Produktnamen oder Zahlen).
+- **Keine Produktnamen, die zum Selbermachen einladen** (Dominik, 30.11.): nicht „UniFi Gateway“, „UniFi 5G Backup“, „Travel Router“, „UniFi Protect“ … sondern die **Leistung** benennen, die wir einrichten („professioneller Ausfallschutz“, „Werbefilter fürs ganze Netz“, „Kameras ohne Cloud-Abo“). Betrifft beim Bauen u. a. NSM-18, NSM-19, NSM-03, NSM-05, NSM-10, NSM-15, NSM-17, NSM-14, NSM-22, NSM-24, NSM-25 – deren Plan-Texte nennen noch UniFi-Produkte und müssen umformuliert werden.
+- **Keine falschen Pauschalaussagen** (z. B. „Dein Repeater halbiert dein WLAN“). Lieber den echten Unterschied erklären.
+
 
 ## Technik beim Videobau (Dominiks Mac)
 
