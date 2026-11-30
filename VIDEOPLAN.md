@@ -26,7 +26,7 @@ Stand: 30.11.2026
 | Di 24.11.2026 | NSM-07 | NetSecure.Media | Mehr Access Points statt stärkerem Router | Gepostet | `NSM-07_Mehr-Access-Points-statt-staerkerem.mp4` |
 | Mo 30.11.2026 | SD-05 | StageDisplay | Ein Rechner, drei Bühnenmonitore | Eingeplant | `SD-05_Ein-Rechner-drei-Buehnenmonitore.mp4` |
 | Di 01.12.2026 | NSM-01 | NetSecure.Media | Internet auf der grünen Wiese | Eingeplant | `NSM-01_Internet-auf-der-gruenen-Wiese.mp4` |
-| Fr 04.12.2026 | TD-04 | TechnikDruck | Spindelmutter für Bambu Lab H2D | Offen | `TD-04_Spindelmutter-fuer-Bambu-Lab-H2D.mp4` |
+| Fr 04.12.2026 | TD-04 | TechnikDruck | Spindelmutter für Bambu Lab H2D | Eingeplant | `TD-04_Spindelmutter-fuer-Bambu-Lab-H2D.mp4` |
 | Di 08.12.2026 | NSM-13 | NetSecure.Media | Internet weg? Die Kasse merkt es nicht. | Offen | `NSM-13_Internet-weg-Die-Kasse-merkt.mp4` |
 | Fr 11.12.2026 | SD-11 | StageDisplay | Die Weihnachtsrede läuft zu lang | Offen | `SD-11_Die-Weihnachtsrede-laeuft-zu-lang.mp4` |
 | Di 15.12.2026 | NSM-08 | NetSecure.Media | Warum Repeater bremsen | Offen | `NSM-08_Warum-Repeater-bremsen.mp4` |
@@ -501,10 +501,10 @@ Wir bringen die Basiseinheit mit: Gateway mit Firewall, 5G-Router und WLAN-Acces
 
 #### Fr 04.12.2026 · TD-04 · Spindelmutter für Bambu Lab H2D
 
-- **Marke:** TechnikDruck · **Serie:** Produkt · **Status:** Offen
-- **Dateiname:** `TD-04_Spindelmutter-fuer-Bambu-Lab-H2D.mp4`
+- **Marke:** TechnikDruck · **Serie:** Produkt · **Status:** Eingeplant
+- **Dateiname:** `TD-04_Spindelmutter-fuer-Bambu-Lab-H2D.mp4` (liegt in `videos/2_eingeplant/`)
 - **Hook (erstes Bild):** Ersatzteil für deine Bambu Lab H2D?
-- **Material:** Produktfoto, 3D-Render oder STL der Spindelmutter
+- **Material:** Keine – 2D-Draufsicht nach den Produktbildern von technikdruck.de (Flansch, 3 Bohrungen, Trapezgewinde)
 - **Sprechertext / Untertitel:**
   1. Ersatzteil für deine Bambu Lab H2D gesucht?
   2. Unsere Spindelmutter mit Trapezgewinde und drei Befestigungsbohrungen – gedruckt aus verschleißfestem iglidur i190PF.

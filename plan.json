@@ -487,7 +487,7 @@
  {
   "series": "Produkt",
   "title": "Spindelmutter für Bambu Lab H2D",
-  "status": "Offen",
+  "status": "Eingeplant",
   "hook": "Ersatzteil für deine Bambu Lab H2D?",
   "voice": [
    "Ersatzteil für deine Bambu Lab H2D gesucht?",
@@ -499,7 +499,7 @@
    "Mutter dreht sich, Bohrungen markiert",
    "Preis-Pill + Endkarte"
   ],
-  "assets": "Produktfoto, 3D-Render oder STL der Spindelmutter",
+  "assets": "Keine – 2D-Draufsicht nach den Produktbildern von technikdruck.de (Flansch, 3 Bohrungen, Trapezgewinde)",
   "id": "TD-04",
   "brand": "td",
   "date": "2026-12-04",
@@ -514,7 +514,8 @@
   "caption": "Ersatzteil für deine Bambu Lab H2D?\n\nUnsere Spindelmutter mit Trapezgewinde und drei Befestigungsbohrungen – gedruckt aus verschleißfestem iglidur i190PF. Ab 7,62 Euro, gefertigt in Ostfriesland.\n\n👉 Anfrage & Shop: technikdruck.de (Link in Bio)\n\n#TechnikDruck #3DDruck #Ersatzteil #Ostfriesland #Leer #BambuLab #H2D",
   "tt_title": "Spindelmutter für Bambu Lab H2D",
   "yt_title": "Ersatzteil für deine Bambu Lab H2D? #shorts",
-  "filename": "TD-04_Spindelmutter-fuer-Bambu-Lab-H2D.mp4"
+  "filename": "TD-04_Spindelmutter-fuer-Bambu-Lab-H2D.mp4",
+  "file": "videos/2_eingeplant/TD-04_Spindelmutter-fuer-Bambu-Lab-H2D.mp4"
  },
  {
   "series": "UniFi erklärt",
