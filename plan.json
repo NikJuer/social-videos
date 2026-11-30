@@ -564,7 +564,7 @@
  {
   "series": "Saison",
   "title": "Die Weihnachtsrede läuft zu lang",
-  "status": "Offen",
+  "status": "Eingeplant",
   "hook": "Die Weihnachtsrede vom Chef. Minute 14.",
   "voice": [
    "Die Weihnachtsrede vom Chef. Minute vierzehn.",
@@ -591,7 +591,9 @@
   "caption": "Die Weihnachtsrede vom Chef. Minute 14.\n\nMit der Redezeit-Anzeige von StageDisplay Regie sieht er, wann es Zeit fürs Buffet ist. Grün, gelb, rot. Frohe Weihnachten!\n\n👉 Kostenlos testen: stagedisplay.net (Link in Bio)\n\n#StageDisplayRegie #Veranstaltungstechnik #EventTech #Bühnentechnik #Konferenz #Weihnachtsfeier #Firmenfeier",
   "tt_title": "Die Weihnachtsrede läuft zu lang",
   "yt_title": "Die Weihnachtsrede vom Chef. Minute 14. #shorts",
-  "filename": "SD-11_Die-Weihnachtsrede-laeuft-zu-lang.mp4"
+  "filename": "SD-11_Die-Weihnachtsrede-laeuft-zu-lang.mp4",
+  "file": "videos/2_eingeplant/SD-11_Die-Weihnachtsrede-laeuft-zu-lang.mp4",
+  "note": "Redezeit-Ampel wie in StageDisplay 1.3.5: grün, gelb ab 2 Minuten, bei Überzug rot/weiß blinkend mit Minuszeichen."
  },
  {
   "series": "UniFi erklärt",

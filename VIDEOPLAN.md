@@ -28,7 +28,7 @@ Stand: 30.11.2026
 | Di 01.12.2026 | NSM-01 | NetSecure.Media | Internet auf der grünen Wiese | Eingeplant | `NSM-01_Internet-auf-der-gruenen-Wiese.mp4` |
 | Fr 04.12.2026 | TD-04 | TechnikDruck | Spindelmutter für Bambu Lab H2D | Eingeplant | `TD-04_Spindelmutter-fuer-Bambu-Lab-H2D.mp4` |
 | Di 08.12.2026 | NSM-13 | NetSecure.Media | Internet weg? Die Kasse merkt es nicht. | Eingeplant | `NSM-13_Internet-weg-Die-Kasse-merkt.mp4` |
-| Fr 11.12.2026 | SD-11 | StageDisplay | Die Weihnachtsrede läuft zu lang | Offen | `SD-11_Die-Weihnachtsrede-laeuft-zu-lang.mp4` |
+| Fr 11.12.2026 | SD-11 | StageDisplay | Die Weihnachtsrede läuft zu lang | Eingeplant | `SD-11_Die-Weihnachtsrede-laeuft-zu-lang.mp4` |
 | Di 15.12.2026 | NSM-08 | NetSecure.Media | Warum Repeater bremsen | Offen | `NSM-08_Warum-Repeater-bremsen.mp4` |
 | Fr 18.12.2026 | TD-10 | TechnikDruck | Weihnachten gerettet | Offen | `TD-10_Weihnachten-gerettet.mp4` |
 | Di 22.12.2026 | NSM-18 | NetSecure.Media | Werbung im ganzen Heimnetz blocken | Offen | `NSM-18_Werbung-im-ganzen-Heimnetz-blocken.mp4` |
@@ -572,9 +572,10 @@ Mit einem 5G-Backup von UniFi springt das Mobilfunknetz automatisch ein. Kasse, 
 
 #### Fr 11.12.2026 · SD-11 · Die Weihnachtsrede läuft zu lang
 
-- **Marke:** StageDisplay · **Serie:** Saison · **Status:** Offen
-- **Dateiname:** `SD-11_Die-Weihnachtsrede-laeuft-zu-lang.mp4`
+- **Marke:** StageDisplay · **Serie:** Saison · **Status:** Eingeplant
+- **Dateiname:** `SD-11_Die-Weihnachtsrede-laeuft-zu-lang.mp4` (liegt in `videos/2_eingeplant/`)
 - **Hook (erstes Bild):** Die Weihnachtsrede vom Chef. Minute 14.
+- **Hinweis:** Redezeit-Ampel wie in StageDisplay 1.3.5: grün, gelb ab 2 Minuten, bei Überzug rot/weiß blinkend mit Minuszeichen.
 - **Material:** Keine
 - **Sprechertext / Untertitel:**
   1. Die Weihnachtsrede vom Chef. Minute vierzehn.
