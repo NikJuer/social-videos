@@ -509,26 +509,31 @@ Denn wer posten kann, teilt dein Event – die beste Werbung fürs nächste Jahr
 
 - **Marke:** TechnikDruck · **Serie:** Produkt · **Status:** Eingeplant
 - **Dateiname:** `TD-04_Spindelmutter-fuer-Bambu-Lab-H2D.mp4` (liegt in `videos/2_eingeplant/`)
-- **Hook (erstes Bild):** Ersatzteil für deine Bambu Lab H2D?
+- **Hook (erstes Bild):** Dein H2D fährt nicht mehr sauber hoch und runter – und das Heizbett hängt schief?
+- **Hinweis:** Am 30.11.2026 auf Dominiks Wunsch umgebaut: Aufhänger ist das Symptom (Heizbett fährt nicht sauber, hängt schief). Material nicht mehr im Sprechertext, nur als kleiner Chip und in der Caption.
 - **Material:** Keine – 2D-Draufsicht nach den Produktbildern von technikdruck.de (Flansch, 3 Bohrungen, Trapezgewinde)
 - **Sprechertext / Untertitel:**
-  1. Ersatzteil für deine Bambu Lab H2D gesucht?
-  2. Unsere Spindelmutter mit Trapezgewinde und drei Befestigungsbohrungen – gedruckt aus verschleißfestem iglidur i190PF.
-  3. Ab 7,62 Euro, gefertigt in Ostfriesland.
+  1. Dein H2D fährt nicht mehr sauber hoch und runter – und das Heizbett hängt schief?
+  2. Dann ist wohl die Spindelmutter defekt.
+  3. Unsere Ersatz-Spindelmutter passt genau für den Bambu Lab H2D – verschleißfest und ab 7,62 Euro.
+  4. Gefertigt in Ostfriesland.
 - **Szenen:**
-  - Silhouette Drucker, Zoom auf Z-Spindel
-  - Mutter dreht sich, Bohrungen markiert
-  - Preis-Pill + Endkarte
-- **TikTok-Titel:** Spindelmutter für Bambu Lab H2D
-- **YouTube-Titel:** Ersatzteil für deine Bambu Lab H2D? #shorts
+  - H2D von vorn: Heizbett ruckelt, kippt zur Seite
+  - Zoom: verschlissene Messing-Spindelmutter
+  - Ersatzmutter (Draufsicht), „Passt für Bambu Lab H2D“
+  - Endkarte mit Preis
+- **TikTok-Titel:** H2D-Heizbett hängt schief?
+- **YouTube-Titel:** H2D-Heizbett hängt schief? Dann ist wohl die Spindelmutter defekt. #shorts
 - **Caption:**
 
 ```text
-Ersatzteil für deine Bambu Lab H2D?
+Dein H2D fährt nicht mehr sauber hoch und runter – und das Heizbett hängt schief? 😬
 
-Unsere Spindelmutter mit Trapezgewinde und drei Befestigungsbohrungen – gedruckt aus verschleißfestem iglidur i190PF. Ab 7,62 Euro, gefertigt in Ostfriesland.
+Dann ist wohl die Spindelmutter defekt. Unsere Ersatz-Spindelmutter passt genau für den Bambu Lab H2D – verschleißfest aus iglidur® i190PF, ab 7,62 Euro, gefertigt in Ostfriesland.
 
 👉 Anfrage & Shop: technikdruck.de (Link in Bio)
+
+Eigenkonstruktion, kein Originalteil von Bambu Lab.
 
 #TechnikDruck #3DDruck #Ersatzteil #Ostfriesland #Leer #BambuLab #H2D
 ```

@@ -492,16 +492,18 @@
   "series": "Produkt",
   "title": "Spindelmutter für Bambu Lab H2D",
   "status": "Eingeplant",
-  "hook": "Ersatzteil für deine Bambu Lab H2D?",
+  "hook": "Dein H2D fährt nicht mehr sauber hoch und runter – und das Heizbett hängt schief?",
   "voice": [
-   "Ersatzteil für deine Bambu Lab H2D gesucht?",
-   "Unsere Spindelmutter mit Trapezgewinde und drei Befestigungsbohrungen – gedruckt aus verschleißfestem iglidur i190PF.",
-   "Ab 7,62 Euro, gefertigt in Ostfriesland."
+   "Dein H2D fährt nicht mehr sauber hoch und runter – und das Heizbett hängt schief?",
+   "Dann ist wohl die Spindelmutter defekt.",
+   "Unsere Ersatz-Spindelmutter passt genau für den Bambu Lab H2D – verschleißfest und ab 7,62 Euro.",
+   "Gefertigt in Ostfriesland."
   ],
   "scenes": [
-   "Silhouette Drucker, Zoom auf Z-Spindel",
-   "Mutter dreht sich, Bohrungen markiert",
-   "Preis-Pill + Endkarte"
+   "H2D von vorn: Heizbett ruckelt, kippt zur Seite",
+   "Zoom: verschlissene Messing-Spindelmutter",
+   "Ersatzmutter (Draufsicht), „Passt für Bambu Lab H2D“",
+   "Endkarte mit Preis"
   ],
   "assets": "Keine – 2D-Draufsicht nach den Produktbildern von technikdruck.de (Flansch, 3 Bohrungen, Trapezgewinde)",
   "id": "TD-04",
@@ -515,11 +517,12 @@
    "TikTok",
    "YouTube Short"
   ],
-  "caption": "Ersatzteil für deine Bambu Lab H2D?\n\nUnsere Spindelmutter mit Trapezgewinde und drei Befestigungsbohrungen – gedruckt aus verschleißfestem iglidur i190PF. Ab 7,62 Euro, gefertigt in Ostfriesland.\n\n👉 Anfrage & Shop: technikdruck.de (Link in Bio)\n\n#TechnikDruck #3DDruck #Ersatzteil #Ostfriesland #Leer #BambuLab #H2D",
-  "tt_title": "Spindelmutter für Bambu Lab H2D",
-  "yt_title": "Ersatzteil für deine Bambu Lab H2D? #shorts",
+  "caption": "Dein H2D fährt nicht mehr sauber hoch und runter – und das Heizbett hängt schief? 😬\n\nDann ist wohl die Spindelmutter defekt. Unsere Ersatz-Spindelmutter passt genau für den Bambu Lab H2D – verschleißfest aus iglidur® i190PF, ab 7,62 Euro, gefertigt in Ostfriesland.\n\n👉 Anfrage & Shop: technikdruck.de (Link in Bio)\n\nEigenkonstruktion, kein Originalteil von Bambu Lab.\n\n#TechnikDruck #3DDruck #Ersatzteil #Ostfriesland #Leer #BambuLab #H2D",
+  "tt_title": "H2D-Heizbett hängt schief?",
+  "yt_title": "H2D-Heizbett hängt schief? Dann ist wohl die Spindelmutter defekt. #shorts",
   "filename": "TD-04_Spindelmutter-fuer-Bambu-Lab-H2D.mp4",
-  "file": "videos/2_eingeplant/TD-04_Spindelmutter-fuer-Bambu-Lab-H2D.mp4"
+  "file": "videos/2_eingeplant/TD-04_Spindelmutter-fuer-Bambu-Lab-H2D.mp4",
+  "note": "Am 30.11.2026 auf Dominiks Wunsch umgebaut: Aufhänger ist das Symptom (Heizbett fährt nicht sauber, hängt schief). Material nicht mehr im Sprechertext, nur als kleiner Chip und in der Caption."
  },
  {
   "series": "UniFi erklärt",
