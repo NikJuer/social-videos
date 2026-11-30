@@ -1,25 +1,36 @@
-# Aktueller Stand (29.11.2026)
+# Aktueller Stand (30.11.2026, nachmittags)
 
-## Verpasster Termin: SD-05 wird nachgeholt
+## Eingeplant in Metricool (jeweils + Instagram-Story am selben Tag)
 
-**SD-05 „Ein Rechner, drei Bühnenmonitore“** war für Fr 27.11.2026 geplant, aber es war kein Video fertig. Es wird nachgeholt:
+| Termin | ID | Video | Hinweis |
+|---|---|---|---|
+| Mo 30.11. **18:00** (Story 20:00) | SD-05 | Ein Rechner, drei Bühnenmonitore | Nachholtermin für den verpassten Fr 27.11.; erst am Nachmittag fertig, daher 18:00 statt 10:00 |
+| Di 01.12. 10:00 | NSM-01 | Internet auf der grünen Wiese | Auf Dominiks Hinweis komplett neu: Tausende Menschen, Mobilfunk überlastet → wir bauen vor Ort auf, Absprache mit Netzbetreibern, WLAN für Team & Gäste, Social-Media-Reichweite. Wichtiges Akquise-Video. |
+| Fr 04.12. 10:00 | TD-04 | Spindelmutter für Bambu Lab H2D | Neu: Aufhänger „Heizbett hängt schief“. Material (iglidur) nur noch klein im Bild und in der Caption. |
+| Di 08.12. 10:00 | NSM-13 | Internet weg? Die Kasse merkt es nicht. | „UniFi 5G Backup“ ist kein Produktname → allgemein „5G-Backup von UniFi“ |
+| Fr 11.12. 10:00 | SD-11 | Die Weihnachtsrede läuft zu lang | Redezeit-Ampel exakt wie in StageDisplay 1.3.5 |
+| Di 15.12. 10:00 | NSM-08 | Warum Repeater bremsen | Hook als Frage, „viele Repeater“ statt pauschal; erklärt das Warum, grenzt sich von NSM-28 ab |
 
-- **Neuer Termin: Montag 30.11.2026, 10:00** auf Instagram (Reel), TikTok und YouTube (Short)
-- Instagram-Story am selben Tag um 18:00
-- Stimme: Helmut (Eleven v4), Inhalt und Caption wie in `plan.json`
-- `plan.json` ist bereits auf Mo 30.11. umgestellt
+Vorlauf damit bis 15.12. (gut zwei Wochen).
 
-## Für Claude Code: das ist zu tun
+## Für Claude Code: als Nächstes
 
-Reihenfolge nach Dringlichkeit. Nach dem Bauen jeweils selbst einplanen (Rolle „Planung“ in `CLAUDE.md`), damit nicht wieder ein Termin ausfällt.
+1. **TD-10** „Weihnachten gerettet“ – Fr 18.12. (Stimme Ostfriesland)
+2. **NSM-18** „Werbung im ganzen Heimnetz blocken“ – Di 22.12.
+3. **SD-06** „5 Dinge auf jedem Bühnenmonitor“ – Mi 23.12.
+4. **NSM-19** „Dein WLAN fährt mit in den Urlaub“ – Di 29.12. (optional Foto aus Dominiks Wohnwagen)
+5. **SD-12** „StageDisplay 2026“ – Mi 30.12. – **Material nötig:** Dominiks Liste der Neuerungen 2026. Jetzt schon anfragen.
 
-1. **SD-05** bauen und für **Mo 30.11. 10:00** einplanen. Höchste Priorität.
-2. **NSM-01** „Internet auf der grünen Wiese“ für **Di 01.12. 10:00**. Erster Entwurf wurde verworfen, komplett neu bauen. Stimme Helmut, „NetSecure Punkt Media“ sprechen, Slogan am Ende flüstern.
-3. **TD-04** „Spindelmutter für Bambu Lab H2D“ für **Fr 04.12. 10:00**. Stimme „Junger Mann aus Ostfriesland“. Braucht Produktfoto, Render oder STL: falls nicht im Repo, bei Dominik anfragen.
-4. Danach weiter vorbauen in Terminreihenfolge (NSM-13, SD-11, NSM-08, TD-10, …), Ziel: immer mindestens zwei Wochen Vorlauf in Metricool.
+## Regeln aus dieser Runde (zusätzlich zu CLAUDE.md)
 
-Videos mit Status `Material nötig` (z. B. SD-12 am 30.12.) brauchen echte Fotos oder Clips von Dominik. Frühzeitig nachfragen, nicht erst kurz vor dem Termin.
+- **NetSecure.Media:** Name mit „Punkt“ sprechen, Slogan am Ende flüstern (`[whispers]`), siehe CLAUDE.md.
+- **Realistischer darstellen**, wo es um echte Einsätze geht (Events, Läden): Szenen mit Menschen/Orten statt nur Symbolen. Event-Netze: immer „wir bauen vor Ort auf“, nicht „vorkonfiguriert übergeben“.
+- **Produktvideos (TechnikDruck):** mit dem Problem/Symptom einsteigen, das der Kunde sieht. Materialnamen nicht sprechen, nur im Bild/der Caption.
+- **Fakten vorsichtig formulieren** (keine Pauschalaussagen, keine erfundenen Produktnamen oder Zahlen).
 
-## Aufgeräumt am 29.11.2026
+## Technik beim Videobau (Dominiks Mac)
 
-Alle Videos bis NSM-07 (24.11.) sind laut Metricool veröffentlicht. Sie liegen jetzt in `videos/3_veroeffentlicht/` und stehen in `plan.json` auf `Gepostet`. In Metricool ist aktuell nichts mehr eingeplant.
+- Vorlagen: Ordner `~/ClaudeAI/Socal/<id>/` (z. B. `nsm01`, `sd05`, `td04`): `index.html` mit `renderAt(t)`, `tts_v4.py` (Eleven v4, Wortzeiten, `[whispers]`-Tag wird übersprungen), `render.js` (bricht bei fehlenden Schriften/Dateien ab), `make_fonts.py` (Schriften eingebettet).
+- Kontaktabzug: `python3 ~/ClaudeAI/Socal/werkzeuge/kontaktabzug.py <video> <bild.png>`.
+- Buchstabierte Kürzel (P-L-A …) richtet ElevenLabs falsch aus → Zeiten mit `silencedetect` prüfen.
+- Lautheit: zweistufig `loudnorm` (I=-15, TP=-1.5), BT.709-Tags setzen.

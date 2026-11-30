@@ -29,7 +29,7 @@ Stand: 30.11.2026
 | Fr 04.12.2026 | TD-04 | TechnikDruck | Spindelmutter für Bambu Lab H2D | Eingeplant | `TD-04_Spindelmutter-fuer-Bambu-Lab-H2D.mp4` |
 | Di 08.12.2026 | NSM-13 | NetSecure.Media | Internet weg? Die Kasse merkt es nicht. | Eingeplant | `NSM-13_Internet-weg-Die-Kasse-merkt.mp4` |
 | Fr 11.12.2026 | SD-11 | StageDisplay | Die Weihnachtsrede läuft zu lang | Eingeplant | `SD-11_Die-Weihnachtsrede-laeuft-zu-lang.mp4` |
-| Di 15.12.2026 | NSM-08 | NetSecure.Media | Warum Repeater bremsen | Offen | `NSM-08_Warum-Repeater-bremsen.mp4` |
+| Di 15.12.2026 | NSM-08 | NetSecure.Media | Warum Repeater bremsen | Eingeplant | `NSM-08_Warum-Repeater-bremsen.mp4` |
 | Fr 18.12.2026 | TD-10 | TechnikDruck | Weihnachten gerettet | Offen | `TD-10_Weihnachten-gerettet.mp4` |
 | Di 22.12.2026 | NSM-18 | NetSecure.Media | Werbung im ganzen Heimnetz blocken | Offen | `NSM-18_Werbung-im-ganzen-Heimnetz-blocken.mp4` |
 | Mi 23.12.2026 | SD-06 | StageDisplay | 5 Dinge auf jedem Bühnenmonitor | Offen | `SD-06_5-Dinge-auf-jedem-Buehnenmonitor.mp4` |
@@ -601,28 +601,30 @@ Mit der Redezeit-Anzeige von StageDisplay Regie sieht er, wann es Zeit fürs Buf
 
 #### Di 15.12.2026 · NSM-08 · Warum Repeater bremsen
 
-- **Marke:** NetSecure.Media · **Serie:** UniFi erklärt · **Status:** Offen
-- **Dateiname:** `NSM-08_Warum-Repeater-bremsen.mp4`
-- **Hook (erstes Bild):** Dein Repeater halbiert dein WLAN.
+- **Marke:** NetSecure.Media · **Serie:** UniFi erklärt · **Status:** Eingeplant
+- **Dateiname:** `NSM-08_Warum-Repeater-bremsen.mp4` (liegt in `videos/2_eingeplant/`)
+- **Hook (erstes Bild):** Dein Repeater halbiert dein WLAN?
+- **Hinweis:** Hook als Frage und „Viele Repeater“ statt pauschal – Dualband-Repeater halbieren nicht immer. Grenzt sich von NSM-28 ab: erklärt das Warum (geteilte Sendezeit), Lösung Kabel oder geplantes Mesh mit eigenem Backhaul.
 - **Material:** Keine
 - **Sprechertext / Untertitel:**
-  1. Dein Repeater halbiert dein WLAN.
-  2. Er muss jede Übertragung zweimal funken: einmal zum Router, einmal zu dir.
+  1. Dein Repeater halbiert dein WLAN?
+  2. Viele Repeater müssen jede Übertragung zweimal funken: einmal zum Router, einmal zu dir.
   3. Ein Access Point mit Kabel hat dieses Problem nicht.
   4. Wo kein Kabel geht, planen wir Mesh so, dass es trotzdem schnell bleibt.
+  5. NetSecure.Media. (geflüstert) Technik, die funktioniert.
 - **Szenen:**
   - Repeater zwischen Router und Handy, Datenpaket pendelt doppelt
   - Geschwindigkeitsbalken halbiert sich
   - Kabel ersetzt Funkstrecke, Balken voll
   - Endkarte
 - **TikTok-Titel:** Warum Repeater bremsen
-- **YouTube-Titel:** Dein Repeater halbiert dein WLAN. #shorts
+- **YouTube-Titel:** Dein Repeater halbiert dein WLAN? #shorts
 - **Caption:**
 
 ```text
-Dein Repeater halbiert dein WLAN.
+Dein Repeater halbiert dein WLAN?
 
-Er muss jede Übertragung zweimal funken: einmal zum Router, einmal zu dir. Ein Access Point mit Kabel hat dieses Problem nicht. Wo kein Kabel geht, planen wir Mesh so, dass es trotzdem schnell bleibt.
+Viele Repeater müssen jede Übertragung zweimal funken: einmal zum Router, einmal zu dir. Ein Access Point mit Kabel hat dieses Problem nicht. Wo kein Kabel geht, planen wir Mesh so, dass es trotzdem schnell bleibt.
 
 👉 Beratung & Installation in Leer und Ostfriesland: netsecure.media (Link in Bio)
 

@@ -598,13 +598,14 @@
  {
   "series": "UniFi erklärt",
   "title": "Warum Repeater bremsen",
-  "status": "Offen",
-  "hook": "Dein Repeater halbiert dein WLAN.",
+  "status": "Eingeplant",
+  "hook": "Dein Repeater halbiert dein WLAN?",
   "voice": [
-   "Dein Repeater halbiert dein WLAN.",
-   "Er muss jede Übertragung zweimal funken: einmal zum Router, einmal zu dir.",
+   "Dein Repeater halbiert dein WLAN?",
+   "Viele Repeater müssen jede Übertragung zweimal funken: einmal zum Router, einmal zu dir.",
    "Ein Access Point mit Kabel hat dieses Problem nicht.",
-   "Wo kein Kabel geht, planen wir Mesh so, dass es trotzdem schnell bleibt."
+   "Wo kein Kabel geht, planen wir Mesh so, dass es trotzdem schnell bleibt.",
+   "NetSecure.Media. (geflüstert) Technik, die funktioniert."
   ],
   "scenes": [
    "Repeater zwischen Router und Handy, Datenpaket pendelt doppelt",
@@ -624,10 +625,12 @@
    "TikTok",
    "YouTube Short"
   ],
-  "caption": "Dein Repeater halbiert dein WLAN.\n\nEr muss jede Übertragung zweimal funken: einmal zum Router, einmal zu dir. Ein Access Point mit Kabel hat dieses Problem nicht. Wo kein Kabel geht, planen wir Mesh so, dass es trotzdem schnell bleibt.\n\n👉 Beratung & Installation in Leer und Ostfriesland: netsecure.media (Link in Bio)\n\n#NetSecureMedia #UniFi #Ubiquiti #Netzwerktechnik #WLAN #Ostfriesland #Leer #Mesh #Heimnetz",
+  "caption": "Dein Repeater halbiert dein WLAN?\n\nViele Repeater müssen jede Übertragung zweimal funken: einmal zum Router, einmal zu dir. Ein Access Point mit Kabel hat dieses Problem nicht. Wo kein Kabel geht, planen wir Mesh so, dass es trotzdem schnell bleibt.\n\n👉 Beratung & Installation in Leer und Ostfriesland: netsecure.media (Link in Bio)\n\n#NetSecureMedia #UniFi #Ubiquiti #Netzwerktechnik #WLAN #Ostfriesland #Leer #Mesh #Heimnetz",
   "tt_title": "Warum Repeater bremsen",
-  "yt_title": "Dein Repeater halbiert dein WLAN. #shorts",
-  "filename": "NSM-08_Warum-Repeater-bremsen.mp4"
+  "yt_title": "Dein Repeater halbiert dein WLAN? #shorts",
+  "filename": "NSM-08_Warum-Repeater-bremsen.mp4",
+  "file": "videos/2_eingeplant/NSM-08_Warum-Repeater-bremsen.mp4",
+  "note": "Hook als Frage und „Viele Repeater“ statt pauschal – Dualband-Repeater halbieren nicht immer. Grenzt sich von NSM-28 ab: erklärt das Warum (geteilte Sendezeit), Lösung Kabel oder geplantes Mesh mit eigenem Backhaul."
  },
  {
   "series": "Saison",
