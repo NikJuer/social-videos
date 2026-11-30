@@ -646,17 +646,21 @@
  {
   "series": "Saison",
   "title": "Weihnachten gerettet",
-  "status": "Offen",
-  "hook": "Heiligabend. Und am Lieblingsspielzeug ist was abgebrochen.",
+  "status": "Eingeplant",
+  "hook": "Kurz vor Heiligabend – und am Lieblingsspielzeug ist ein Teil abgebrochen?",
   "voice": [
    "Kurz vor Heiligabend – und am Lieblingsspielzeug ist ein Teil abgebrochen?",
+   "Ersatzteil gibt’s nirgends mehr?",
    "Beschreib uns das Teil oder schick ein Foto. Wir drucken es nach.",
    "Frohe Weihnachten aus Ostfriesland!"
   ],
   "scenes": [
-   "Geschenk, Teil fällt ab",
-   "Anfrage → Druck → Teil passt",
-   "Endkarte mit Gruß"
+   "Spielzeugbagger unterm Weihnachtsbaum, Schaufel bricht ab",
+   "Suche: „Ersatzteil Bagger-Schaufel – nicht mehr lieferbar“",
+   "Handy: Anfrage an TechnikDruck mit Beschreibung und Foto",
+   "Drucker druckt die Schaufel nach",
+   "Neue Schaufel passt, Schnee, „Passt wieder“",
+   "Endkarte TechnikDruck.de mit „Frohe Weihnachten!“"
   ],
   "assets": "Keine",
   "id": "TD-10",
@@ -670,10 +674,12 @@
    "TikTok",
    "YouTube Short"
   ],
-  "caption": "Heiligabend. Und am Lieblingsspielzeug ist was abgebrochen.\n\nBeschreib uns das Teil oder schick ein Foto. Wir drucken es nach. Frohe Weihnachten aus Ostfriesland!\n\n👉 Anfrage & Shop: technikdruck.de (Link in Bio)\n\n#TechnikDruck #3DDruck #Ersatzteil #Ostfriesland #Leer #Weihnachten",
+  "caption": "Kurz vor Heiligabend – und am Lieblingsspielzeug ist ein Teil abgebrochen? 🎄\n\nErsatzteil gibt’s nirgends mehr? Beschreib uns das Teil oder schick ein Foto. Wir drucken es nach.\n\nFrohe Weihnachten aus Ostfriesland! ⭐\n\n👉 Anfrage & Shop: technikdruck.de (Link in Bio)\n\n#TechnikDruck #3DDruck #Ersatzteil #Ostfriesland #Leer #Weihnachten",
   "tt_title": "Weihnachten gerettet",
-  "yt_title": "Heiligabend. Und am Lieblingsspielzeug ist was abgebrochen. #shorts",
-  "filename": "TD-10_Weihnachten-gerettet.mp4"
+  "yt_title": "Kurz vor Heiligabend – Teil vom Lieblingsspielzeug abgebrochen? #shorts",
+  "filename": "TD-10_Weihnachten-gerettet.mp4",
+  "file": "videos/2_eingeplant/TD-10_Weihnachten-gerettet.mp4",
+  "note": "Satz „Ersatzteil gibt’s nirgends mehr?“ ergänzt (Symptom zuerst, dann Lösung). Kein Liefertermin versprochen."
  },
  {
   "series": "UniFi erklärt",

@@ -30,7 +30,7 @@ Stand: 30.11.2026
 | Di 08.12.2026 | NSM-13 | NetSecure.Media | Internet weg? Die Kasse merkt es nicht. | Eingeplant | `NSM-13_Internet-weg-Die-Kasse-merkt.mp4` |
 | Fr 11.12.2026 | SD-11 | StageDisplay | Die Weihnachtsrede läuft zu lang | Eingeplant | `SD-11_Die-Weihnachtsrede-laeuft-zu-lang.mp4` |
 | Di 15.12.2026 | NSM-08 | NetSecure.Media | Repeater oder Access Point? | Eingeplant | `NSM-08_Repeater-oder-Access-Point.mp4` |
-| Fr 18.12.2026 | TD-10 | TechnikDruck | Weihnachten gerettet | Offen | `TD-10_Weihnachten-gerettet.mp4` |
+| Fr 18.12.2026 | TD-10 | TechnikDruck | Weihnachten gerettet | Eingeplant | `TD-10_Weihnachten-gerettet.mp4` |
 | Di 22.12.2026 | NSM-18 | NetSecure.Media | Werbung im ganzen Heimnetz blocken | Offen | `NSM-18_Werbung-im-ganzen-Heimnetz-blocken.mp4` |
 | Mi 23.12.2026 | SD-06 | StageDisplay | 5 Dinge auf jedem Bühnenmonitor | Offen | `SD-06_5-Dinge-auf-jedem-Buehnenmonitor.mp4` |
 | Di 29.12.2026 | NSM-19 | NetSecure.Media | Dein WLAN fährt mit in den Urlaub | Offen | `NSM-19_Dein-WLAN-faehrt-mit-in.mp4` |
@@ -648,26 +648,33 @@ Wir planen, bauen ein und behalten alles aus der Ferne im Blick.
 
 #### Fr 18.12.2026 · TD-10 · Weihnachten gerettet
 
-- **Marke:** TechnikDruck · **Serie:** Saison · **Status:** Offen
-- **Dateiname:** `TD-10_Weihnachten-gerettet.mp4`
-- **Hook (erstes Bild):** Heiligabend. Und am Lieblingsspielzeug ist was abgebrochen.
+- **Marke:** TechnikDruck · **Serie:** Saison · **Status:** Eingeplant
+- **Dateiname:** `TD-10_Weihnachten-gerettet.mp4` (liegt in `videos/2_eingeplant/`)
+- **Hook (erstes Bild):** Kurz vor Heiligabend – und am Lieblingsspielzeug ist ein Teil abgebrochen?
+- **Hinweis:** Satz „Ersatzteil gibt’s nirgends mehr?“ ergänzt (Symptom zuerst, dann Lösung). Kein Liefertermin versprochen.
 - **Material:** Keine
 - **Sprechertext / Untertitel:**
   1. Kurz vor Heiligabend – und am Lieblingsspielzeug ist ein Teil abgebrochen?
-  2. Beschreib uns das Teil oder schick ein Foto. Wir drucken es nach.
-  3. Frohe Weihnachten aus Ostfriesland!
+  2. Ersatzteil gibt’s nirgends mehr?
+  3. Beschreib uns das Teil oder schick ein Foto. Wir drucken es nach.
+  4. Frohe Weihnachten aus Ostfriesland!
 - **Szenen:**
-  - Geschenk, Teil fällt ab
-  - Anfrage → Druck → Teil passt
-  - Endkarte mit Gruß
+  - Spielzeugbagger unterm Weihnachtsbaum, Schaufel bricht ab
+  - Suche: „Ersatzteil Bagger-Schaufel – nicht mehr lieferbar“
+  - Handy: Anfrage an TechnikDruck mit Beschreibung und Foto
+  - Drucker druckt die Schaufel nach
+  - Neue Schaufel passt, Schnee, „Passt wieder“
+  - Endkarte TechnikDruck.de mit „Frohe Weihnachten!“
 - **TikTok-Titel:** Weihnachten gerettet
-- **YouTube-Titel:** Heiligabend. Und am Lieblingsspielzeug ist was abgebrochen. #shorts
+- **YouTube-Titel:** Kurz vor Heiligabend – Teil vom Lieblingsspielzeug abgebrochen? #shorts
 - **Caption:**
 
 ```text
-Heiligabend. Und am Lieblingsspielzeug ist was abgebrochen.
+Kurz vor Heiligabend – und am Lieblingsspielzeug ist ein Teil abgebrochen? 🎄
 
-Beschreib uns das Teil oder schick ein Foto. Wir drucken es nach. Frohe Weihnachten aus Ostfriesland!
+Ersatzteil gibt’s nirgends mehr? Beschreib uns das Teil oder schick ein Foto. Wir drucken es nach.
+
+Frohe Weihnachten aus Ostfriesland! ⭐
 
 👉 Anfrage & Shop: technikdruck.de (Link in Bio)
 
