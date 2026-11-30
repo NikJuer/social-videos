@@ -1,4 +1,4 @@
-# Aktueller Stand (30.11.2026, nachmittags)
+# Aktueller Stand (30.11.2026, abends)
 
 ## Eingeplant in Metricool (jeweils + Instagram-Story am selben Tag)
 
@@ -10,16 +10,16 @@
 | Di 08.12. 10:00 | NSM-13 | Internet weg? Die Kasse merkt es nicht. | Neu: „professioneller Ausfallschutz“ – kein Produktname (sonst richten Kunden es selbst ein) |
 | Fr 11.12. 10:00 | SD-11 | Die Weihnachtsrede läuft zu lang | Redezeit-Ampel exakt wie in StageDisplay 1.3.5 |
 | Di 15.12. 10:00 | NSM-08 | Repeater oder Access Point? | Zweimal überarbeitet: nicht „Funk vs. Kabel“ (Repeater gibt es auch mit LAN), sondern Position und Bauform (Steckdose unten/hinter Möbeln, selbst auf dem Schrank ungleichmäßig, AP für die Decke gebaut), lohnt sich schon im Einfamilienhaus, ein Kabel, mehrere APs = ein WLAN, getrennte Netze, Planung/Einbau/Fernwartung |
+| Fr 18.12. 10:00 | TD-10 | Weihnachten gerettet | Spielzeugbagger, Schaufel bricht ab → Anfrage mit Foto → nachgedruckt. Satz „Ersatzteil gibt’s nirgends mehr?“ ergänzt, kein Liefertermin versprochen |
 
-Vorlauf damit bis 15.12. (gut zwei Wochen).
+Vorlauf damit bis 18.12. (knapp drei Wochen).
 
 ## Für Claude Code: als Nächstes
 
-1. **TD-10** „Weihnachten gerettet“ – Fr 18.12. (Stimme Ostfriesland)
-2. **NSM-18** „Werbung im ganzen Heimnetz blocken“ – Di 22.12.
-3. **SD-06** „5 Dinge auf jedem Bühnenmonitor“ – Mi 23.12.
-4. **NSM-19** „Dein WLAN fährt mit in den Urlaub“ – Di 29.12. (optional Foto aus Dominiks Wohnwagen)
-5. **SD-12** „StageDisplay 2026“ – Mi 30.12. – **Material nötig:** Dominiks Liste der Neuerungen 2026. Jetzt schon anfragen.
+1. **NSM-18** „Werbung im ganzen Heimnetz blocken“ – Di 22.12. – **Inhalt erst mit Dominik abstimmen** (Liste mit Vorteilen und Grenzen am 30.11. vorgelegt; ehrlich bleiben: Werbung direkt in YouTube/Instagram bleibt).
+2. **SD-06** „5 Dinge auf jedem Bühnenmonitor“ – Mi 23.12.
+3. **NSM-19** „Dein WLAN fährt mit in den Urlaub“ – Di 29.12. (optional Foto aus Dominiks Wohnwagen)
+4. **SD-12** „StageDisplay 2026“ – Mi 30.12. – **Material nötig:** Dominiks Liste der Neuerungen 2026. Jetzt schon anfragen.
 
 ## Regeln aus dieser Runde (zusätzlich zu CLAUDE.md)
 
