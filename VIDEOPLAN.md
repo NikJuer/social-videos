@@ -4,7 +4,7 @@ Zwei Uploads pro Woche, jeweils 10:00 Uhr auf Instagram (Reel), TikTok und YouTu
 **Dienstag NetSecure.Media**, **Freitag abwechselnd TechnikDruck und StageDisplay**.
 Wie Videos ins Repo kommen und was danach passiert, steht in der [README](README.md).
 
-Stand: 29.11.2026
+Stand: 30.11.2026
 
 **Status:** `Eingeplant` = in Metricool terminiert · `Gepostet` = veröffentlicht · `Offen` = Video fehlt noch · `Material nötig` = Video fehlt, und es braucht echte Fotos/Clips/Infos von Dominik
 
@@ -24,7 +24,7 @@ Stand: 29.11.2026
 | Di 17.11.2026 | NSM-06 | NetSecure.Media | Kartenzahlung am Glühweinstand | Gepostet | `NSM-06_Kartenzahlung-am-Gluehweinstand.mp4` |
 | Fr 20.11.2026 | TD-03 | TechnikDruck | Material-O-Mat | Gepostet | `TD-03_Material-O-Mat.mp4` |
 | Di 24.11.2026 | NSM-07 | NetSecure.Media | Mehr Access Points statt stärkerem Router | Gepostet | `NSM-07_Mehr-Access-Points-statt-staerkerem.mp4` |
-| Mo 30.11.2026 | SD-05 | StageDisplay | Ein Rechner, drei Bühnenmonitore | Offen | `SD-05_Ein-Rechner-drei-Buehnenmonitore.mp4` |
+| Mo 30.11.2026 | SD-05 | StageDisplay | Ein Rechner, drei Bühnenmonitore | Eingeplant | `SD-05_Ein-Rechner-drei-Buehnenmonitore.mp4` |
 | Di 01.12.2026 | NSM-01 | NetSecure.Media | Internet auf der grünen Wiese | Offen | `NSM-01_Internet-auf-der-gruenen-Wiese.mp4` |
 | Fr 04.12.2026 | TD-04 | TechnikDruck | Spindelmutter für Bambu Lab H2D | Offen | `TD-04_Spindelmutter-fuer-Bambu-Lab-H2D.mp4` |
 | Di 08.12.2026 | NSM-13 | NetSecure.Media | Internet weg? Die Kasse merkt es nicht. | Offen | `NSM-13_Internet-weg-Die-Kasse-merkt.mp4` |
@@ -439,10 +439,10 @@ Gutes WLAN kommt nicht aus einem lauten Gerät, sondern aus mehreren gut verteil
 
 #### Mo 30.11.2026 · SD-05 · Ein Rechner, drei Bühnenmonitore
 
-- **Marke:** StageDisplay · **Serie:** Feature · **Status:** Offen
-- **Dateiname:** `SD-05_Ein-Rechner-drei-Buehnenmonitore.mp4`
+- **Marke:** StageDisplay · **Serie:** Feature · **Status:** Eingeplant
+- **Dateiname:** `SD-05_Ein-Rechner-drei-Buehnenmonitore.mp4` (liegt in `videos/2_eingeplant/`)
 - **Hook (erstes Bild):** Ein Rechner. Drei Monitore. Drei verschiedene Ansichten.
-- **Hinweis:** Termin Fr 27.11.2026 verpasst, weil kein Video fertig war. Wird nachgeholt am Mo 30.11.2026 um 10:00 (Instagram Reel, TikTok, YouTube Short) plus Instagram-Story um 18:00. Höchste Priorität: zuerst bauen (Stimme Helmut, Eleven v4).
+- **Hinweis:** Termin Fr 27.11.2026 verpasst (kein Video fertig). Am Mo 30.11.2026 nachgeholt: gebaut am Nachmittag, daher 18:00 statt 10:00, Story 20:00. Regie-Oberfläche nach StageDisplay 1.3.5 nachgebaut.
 - **Material:** Keine (UI im StageDisplay-Look)
 - **Sprechertext / Untertitel:**
   1. Ein Rechner, drei Monitore, drei verschiedene Ansichten.

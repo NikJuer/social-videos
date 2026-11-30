@@ -417,7 +417,7 @@
  {
   "series": "Feature",
   "title": "Ein Rechner, drei Bühnenmonitore",
-  "status": "Offen",
+  "status": "Eingeplant",
   "hook": "Ein Rechner. Drei Monitore. Drei verschiedene Ansichten.",
   "voice": [
    "Ein Rechner, drei Monitore, drei verschiedene Ansichten.",
@@ -434,7 +434,7 @@
   "brand": "sd",
   "date": "2026-11-30",
   "weekday": "Mo",
-  "time": "10:00",
+  "time": "18:00",
   "hashtags": "#StageDisplayRegie #Veranstaltungstechnik #EventTech #Bühnentechnik #Konferenz #MultiDisplay",
   "platforms": [
    "Instagram Reel",
@@ -445,7 +445,8 @@
   "tt_title": "Ein Rechner, drei Bühnenmonitore",
   "yt_title": "Ein Rechner. Drei Monitore. Drei verschiedene Ansichten. #shorts",
   "filename": "SD-05_Ein-Rechner-drei-Buehnenmonitore.mp4",
-  "note": "Termin Fr 27.11.2026 verpasst, weil kein Video fertig war. Wird nachgeholt am Mo 30.11.2026 um 10:00 (Instagram Reel, TikTok, YouTube Short) plus Instagram-Story um 18:00. Höchste Priorität: zuerst bauen (Stimme Helmut, Eleven v4)."
+  "note": "Termin Fr 27.11.2026 verpasst (kein Video fertig). Am Mo 30.11.2026 nachgeholt: gebaut am Nachmittag, daher 18:00 statt 10:00, Story 20:00. Regie-Oberfläche nach StageDisplay 1.3.5 nachgebaut.",
+  "file": "videos/2_eingeplant/SD-05_Ein-Rechner-drei-Buehnenmonitore.mp4"
  },
  {
   "series": "Event-Netz",
