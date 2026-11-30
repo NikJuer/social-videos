@@ -25,7 +25,7 @@ Stand: 30.11.2026
 | Fr 20.11.2026 | TD-03 | TechnikDruck | Material-O-Mat | Gepostet | `TD-03_Material-O-Mat.mp4` |
 | Di 24.11.2026 | NSM-07 | NetSecure.Media | Mehr Access Points statt stärkerem Router | Gepostet | `NSM-07_Mehr-Access-Points-statt-staerkerem.mp4` |
 | Mo 30.11.2026 | SD-05 | StageDisplay | Ein Rechner, drei Bühnenmonitore | Eingeplant | `SD-05_Ein-Rechner-drei-Buehnenmonitore.mp4` |
-| Di 01.12.2026 | NSM-01 | NetSecure.Media | Internet auf der grünen Wiese | Offen | `NSM-01_Internet-auf-der-gruenen-Wiese.mp4` |
+| Di 01.12.2026 | NSM-01 | NetSecure.Media | Internet auf der grünen Wiese | Eingeplant | `NSM-01_Internet-auf-der-gruenen-Wiese.mp4` |
 | Fr 04.12.2026 | TD-04 | TechnikDruck | Spindelmutter für Bambu Lab H2D | Offen | `TD-04_Spindelmutter-fuer-Bambu-Lab-H2D.mp4` |
 | Di 08.12.2026 | NSM-13 | NetSecure.Media | Internet weg? Die Kasse merkt es nicht. | Offen | `NSM-13_Internet-weg-Die-Kasse-merkt.mp4` |
 | Fr 11.12.2026 | SD-11 | StageDisplay | Die Weihnachtsrede läuft zu lang | Offen | `SD-11_Die-Weihnachtsrede-laeuft-zu-lang.mp4` |
@@ -470,10 +470,10 @@ Bühne vorn bekommt Folie und Redezeit, die Seitenbühne die Notizen, der Regiep
 
 #### Di 01.12.2026 · NSM-01 · Internet auf der grünen Wiese
 
-- **Marke:** NetSecure.Media · **Serie:** Event-Netz · **Status:** Offen
-- **Dateiname:** `NSM-01_Internet-auf-der-gruenen-Wiese.mp4`
+- **Marke:** NetSecure.Media · **Serie:** Event-Netz · **Status:** Eingeplant
+- **Dateiname:** `NSM-01_Internet-auf-der-gruenen-Wiese.mp4` (liegt in `videos/2_eingeplant/`)
 - **Hook (erstes Bild):** Event auf der grünen Wiese. Kein Internet weit und breit.
-- **Hinweis:** Erster Entwurf verworfen – bitte neu erstellen
+- **Hinweis:** Am 30.11.2026 komplett neu gebaut (erster Entwurf verworfen). NetSecure Punkt Media gesprochen, Slogan am Ende geflüstert.
 - **Material:** Keine, komplett animiert
 - **Sprechertext / Untertitel:**
   1. Event auf der grünen Wiese – und kein Internet weit und breit?

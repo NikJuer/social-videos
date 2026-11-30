@@ -451,7 +451,7 @@
  {
   "series": "Event-Netz",
   "title": "Internet auf der grünen Wiese",
-  "status": "Offen",
+  "status": "Eingeplant",
   "hook": "Event auf der grünen Wiese. Kein Internet weit und breit.",
   "voice": [
    "Event auf der grünen Wiese – und kein Internet weit und breit?",
@@ -477,11 +477,12 @@
    "TikTok",
    "YouTube Short"
   ],
-  "note": "Erster Entwurf verworfen – bitte neu erstellen",
+  "note": "Am 30.11.2026 komplett neu gebaut (erster Entwurf verworfen). NetSecure Punkt Media gesprochen, Slogan am Ende geflüstert.",
   "caption": "Event auf der grünen Wiese. Kein Internet weit und breit.\n\nWir bringen die Basiseinheit mit: Gateway mit Firewall, 5G-Router und WLAN-Access-Point. Alles vorkonfiguriert. Aufstellen, einschalten, online. Internet für dein Event – auch auf der grünen Wiese.\n\n👉 Event-Netz anfragen: netsecure.media (Link in Bio)\n\n#NetSecureMedia #EventWLAN #Veranstaltungstechnik #Eventtechnik #UniFi #Ostfriesland #Festival #OpenAir #5G",
   "tt_title": "Internet auf der grünen Wiese",
   "yt_title": "Event auf der grünen Wiese. Kein Internet weit und breit. #shorts",
-  "filename": "NSM-01_Internet-auf-der-gruenen-Wiese.mp4"
+  "filename": "NSM-01_Internet-auf-der-gruenen-Wiese.mp4",
+  "file": "videos/2_eingeplant/NSM-01_Internet-auf-der-gruenen-Wiese.mp4"
  },
  {
   "series": "Produkt",
