@@ -9,7 +9,7 @@
 | Fr 04.12. 10:00 | TD-04 | Spindelmutter für Bambu Lab H2D | Neu: Aufhänger „Heizbett hängt schief“. Material (iglidur) nur noch klein im Bild und in der Caption. |
 | Di 08.12. 10:00 | NSM-13 | Internet weg? Die Kasse merkt es nicht. | Neu: „professioneller Ausfallschutz“ – kein Produktname (sonst richten Kunden es selbst ein) |
 | Fr 11.12. 10:00 | SD-11 | Die Weihnachtsrede läuft zu lang | Redezeit-Ampel exakt wie in StageDisplay 1.3.5 |
-| Di 15.12. 10:00 | NSM-08 | Repeater oder Access Point? | Neu: der echte Unterschied (Anbindung, Platzierung, Zusammenspiel/Roaming/Gästenetz) statt „halbiert dein WLAN“ |
+| Di 15.12. 10:00 | NSM-08 | Repeater oder Access Point? | Zweimal überarbeitet: nicht „Funk vs. Kabel“ (Repeater gibt es auch mit LAN), sondern Position und Bauform (Steckdose unten/hinter Möbeln, selbst auf dem Schrank ungleichmäßig, AP für die Decke gebaut), lohnt sich schon im Einfamilienhaus, ein Kabel, mehrere APs = ein WLAN, getrennte Netze, Planung/Einbau/Fernwartung |
 
 Vorlauf damit bis 15.12. (gut zwei Wochen).
 
@@ -29,6 +29,7 @@ Vorlauf damit bis 15.12. (gut zwei Wochen).
 - **Fakten vorsichtig formulieren** (keine Pauschalaussagen, keine erfundenen Produktnamen oder Zahlen).
 - **Keine Produktnamen, die zum Selbermachen einladen** (Dominik, 30.11.): nicht „UniFi Gateway“, „UniFi 5G Backup“, „Travel Router“, „UniFi Protect“ … sondern die **Leistung** benennen, die wir einrichten („professioneller Ausfallschutz“, „Werbefilter fürs ganze Netz“, „Kameras ohne Cloud-Abo“). Betrifft beim Bauen u. a. NSM-18, NSM-19, NSM-03, NSM-05, NSM-10, NSM-15, NSM-17, NSM-14, NSM-22, NSM-24, NSM-25 – deren Plan-Texte nennen noch UniFi-Produkte und müssen umformuliert werden.
 - **Keine falschen Pauschalaussagen** (z. B. „Dein Repeater halbiert dein WLAN“). Lieber den echten Unterschied erklären.
+- **Erklär- und Vergleichsvideos erst inhaltlich abstimmen:** Unterschiede und Vorteile beider Seiten zuerst als Liste mit Dominik klären, dann Sprechertext und Video bauen. Access Points sind laut Dominik auch für Privatkunden mit kleinen Häusern interessant (Position an der Decke, Bauform).
 
 
 ## Technik beim Videobau (Dominiks Mac)
