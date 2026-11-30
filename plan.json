@@ -598,20 +598,22 @@
  },
  {
   "series": "UniFi erklärt",
-  "title": "Warum Repeater bremsen",
+  "title": "Repeater oder Access Point?",
   "status": "Eingeplant",
-  "hook": "Dein Repeater halbiert dein WLAN?",
+  "hook": "Repeater oder Access Point – was ist der Unterschied?",
   "voice": [
-   "Dein Repeater halbiert dein WLAN?",
-   "Viele Repeater müssen jede Übertragung zweimal funken: einmal zum Router, einmal zu dir.",
-   "Ein Access Point mit Kabel hat dieses Problem nicht.",
-   "Wo kein Kabel geht, planen wir Mesh so, dass es trotzdem schnell bleibt.",
+   "Repeater oder Access Point – was ist der Unterschied?",
+   "Ein Repeater holt sich das WLAN per Funk und gibt nur weiter, was bei ihm ankommt.",
+   "Darum steht er da, wo der Router gerade noch reicht.",
+   "Ein Access Point hängt am Kabel – genau da, wo du WLAN brauchst.",
+   "Und Access Points arbeiten zusammen: überall ein WLAN, dein Handy wechselt automatisch zum nächsten, Gäste bleiben in ihrem eigenen Netz.",
    "NetSecure.Media. (geflüstert) Technik, die funktioniert."
   ],
   "scenes": [
-   "Repeater zwischen Router und Handy, Datenpaket pendelt doppelt",
-   "Geschwindigkeitsbalken halbiert sich",
-   "Kabel ersetzt Funkstrecke, Balken voll",
+   "Repeater (Steckdose) vs. Access Point (Decke)",
+   "Grundriss: Repeater am Rand der Router-Reichweite, gibt nur 2 von 4 Balken weiter",
+   "Access Point per Kabel im Büro, volle Balken",
+   "Drei APs, ein WLAN-Name, Handy wechselt, Gäste-WLAN getrennt",
    "Endkarte"
   ],
   "assets": "Keine",
@@ -620,18 +622,18 @@
   "date": "2026-12-15",
   "weekday": "Di",
   "time": "10:00",
-  "hashtags": "#NetSecureMedia #UniFi #Ubiquiti #Netzwerktechnik #WLAN #Ostfriesland #Leer #Mesh #Heimnetz",
+  "hashtags": "#NetSecureMedia #WLAN #AccessPoint #Repeater #Netzwerktechnik #Ostfriesland #Leer #Heimnetz",
   "platforms": [
    "Instagram Reel",
    "TikTok",
    "YouTube Short"
   ],
-  "caption": "Dein Repeater halbiert dein WLAN?\n\nViele Repeater müssen jede Übertragung zweimal funken: einmal zum Router, einmal zu dir. Ein Access Point mit Kabel hat dieses Problem nicht. Wo kein Kabel geht, planen wir Mesh so, dass es trotzdem schnell bleibt.\n\n👉 Beratung & Installation in Leer und Ostfriesland: netsecure.media (Link in Bio)\n\n#NetSecureMedia #UniFi #Ubiquiti #Netzwerktechnik #WLAN #Ostfriesland #Leer #Mesh #Heimnetz",
-  "tt_title": "Warum Repeater bremsen",
-  "yt_title": "Dein Repeater halbiert dein WLAN? #shorts",
-  "filename": "NSM-08_Warum-Repeater-bremsen.mp4",
-  "file": "videos/2_eingeplant/NSM-08_Warum-Repeater-bremsen.mp4",
-  "note": "Hook als Frage und „Viele Repeater“ statt pauschal – Dualband-Repeater halbieren nicht immer. Grenzt sich von NSM-28 ab: erklärt das Warum (geteilte Sendezeit), Lösung Kabel oder geplantes Mesh mit eigenem Backhaul."
+  "caption": "Repeater oder Access Point – was ist der Unterschied? 🤔\n\nEin Repeater holt sich das WLAN per Funk und gibt nur weiter, was bei ihm ankommt – darum steht er da, wo der Router gerade noch reicht. Ein Access Point hängt am Kabel, genau da, wo du WLAN brauchst. Und Access Points arbeiten zusammen: überall ein WLAN, dein Handy wechselt automatisch zum nächsten, Gäste bleiben in ihrem eigenen Netz.\n\n👉 WLAN-Planung in Leer und Ostfriesland: netsecure.media (Link in Bio)\n\n#NetSecureMedia #WLAN #AccessPoint #Repeater #Netzwerktechnik #Ostfriesland #Leer #Heimnetz",
+  "tt_title": "Repeater oder Access Point?",
+  "yt_title": "Repeater oder Access Point – was ist der Unterschied? #shorts",
+  "filename": "NSM-08_Repeater-oder-Access-Point.mp4",
+  "file": "videos/2_eingeplant/NSM-08_Repeater-oder-Access-Point.mp4",
+  "note": "Auf Dominiks Hinweis neu: nicht „halbiert dein WLAN“ (falsch pauschal), sondern der echte Unterschied – Anbindung, Platzierung, Zusammenspiel (ein WLAN, Roaming, Gästenetz)."
  },
  {
   "series": "Saison",

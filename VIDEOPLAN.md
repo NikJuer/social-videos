@@ -29,7 +29,7 @@ Stand: 30.11.2026
 | Fr 04.12.2026 | TD-04 | TechnikDruck | Spindelmutter für Bambu Lab H2D | Eingeplant | `TD-04_Spindelmutter-fuer-Bambu-Lab-H2D.mp4` |
 | Di 08.12.2026 | NSM-13 | NetSecure.Media | Internet weg? Die Kasse merkt es nicht. | Eingeplant | `NSM-13_Internet-weg-Die-Kasse-merkt.mp4` |
 | Fr 11.12.2026 | SD-11 | StageDisplay | Die Weihnachtsrede läuft zu lang | Eingeplant | `SD-11_Die-Weihnachtsrede-laeuft-zu-lang.mp4` |
-| Di 15.12.2026 | NSM-08 | NetSecure.Media | Warum Repeater bremsen | Eingeplant | `NSM-08_Warum-Repeater-bremsen.mp4` |
+| Di 15.12.2026 | NSM-08 | NetSecure.Media | Repeater oder Access Point? | Eingeplant | `NSM-08_Repeater-oder-Access-Point.mp4` |
 | Fr 18.12.2026 | TD-10 | TechnikDruck | Weihnachten gerettet | Offen | `TD-10_Weihnachten-gerettet.mp4` |
 | Di 22.12.2026 | NSM-18 | NetSecure.Media | Werbung im ganzen Heimnetz blocken | Offen | `NSM-18_Werbung-im-ganzen-Heimnetz-blocken.mp4` |
 | Mi 23.12.2026 | SD-06 | StageDisplay | 5 Dinge auf jedem Bühnenmonitor | Offen | `SD-06_5-Dinge-auf-jedem-Buehnenmonitor.mp4` |
@@ -600,36 +600,38 @@ Mit der Redezeit-Anzeige von StageDisplay Regie sieht er, wann es Zeit fürs Buf
 #StageDisplayRegie #Veranstaltungstechnik #EventTech #Bühnentechnik #Konferenz #Weihnachtsfeier #Firmenfeier
 ```
 
-#### Di 15.12.2026 · NSM-08 · Warum Repeater bremsen
+#### Di 15.12.2026 · NSM-08 · Repeater oder Access Point?
 
 - **Marke:** NetSecure.Media · **Serie:** UniFi erklärt · **Status:** Eingeplant
-- **Dateiname:** `NSM-08_Warum-Repeater-bremsen.mp4` (liegt in `videos/2_eingeplant/`)
-- **Hook (erstes Bild):** Dein Repeater halbiert dein WLAN?
-- **Hinweis:** Hook als Frage und „Viele Repeater“ statt pauschal – Dualband-Repeater halbieren nicht immer. Grenzt sich von NSM-28 ab: erklärt das Warum (geteilte Sendezeit), Lösung Kabel oder geplantes Mesh mit eigenem Backhaul.
+- **Dateiname:** `NSM-08_Repeater-oder-Access-Point.mp4` (liegt in `videos/2_eingeplant/`)
+- **Hook (erstes Bild):** Repeater oder Access Point – was ist der Unterschied?
+- **Hinweis:** Auf Dominiks Hinweis neu: nicht „halbiert dein WLAN“ (falsch pauschal), sondern der echte Unterschied – Anbindung, Platzierung, Zusammenspiel (ein WLAN, Roaming, Gästenetz).
 - **Material:** Keine
 - **Sprechertext / Untertitel:**
-  1. Dein Repeater halbiert dein WLAN?
-  2. Viele Repeater müssen jede Übertragung zweimal funken: einmal zum Router, einmal zu dir.
-  3. Ein Access Point mit Kabel hat dieses Problem nicht.
-  4. Wo kein Kabel geht, planen wir Mesh so, dass es trotzdem schnell bleibt.
-  5. NetSecure.Media. (geflüstert) Technik, die funktioniert.
+  1. Repeater oder Access Point – was ist der Unterschied?
+  2. Ein Repeater holt sich das WLAN per Funk und gibt nur weiter, was bei ihm ankommt.
+  3. Darum steht er da, wo der Router gerade noch reicht.
+  4. Ein Access Point hängt am Kabel – genau da, wo du WLAN brauchst.
+  5. Und Access Points arbeiten zusammen: überall ein WLAN, dein Handy wechselt automatisch zum nächsten, Gäste bleiben in ihrem eigenen Netz.
+  6. NetSecure.Media. (geflüstert) Technik, die funktioniert.
 - **Szenen:**
-  - Repeater zwischen Router und Handy, Datenpaket pendelt doppelt
-  - Geschwindigkeitsbalken halbiert sich
-  - Kabel ersetzt Funkstrecke, Balken voll
+  - Repeater (Steckdose) vs. Access Point (Decke)
+  - Grundriss: Repeater am Rand der Router-Reichweite, gibt nur 2 von 4 Balken weiter
+  - Access Point per Kabel im Büro, volle Balken
+  - Drei APs, ein WLAN-Name, Handy wechselt, Gäste-WLAN getrennt
   - Endkarte
-- **TikTok-Titel:** Warum Repeater bremsen
-- **YouTube-Titel:** Dein Repeater halbiert dein WLAN? #shorts
+- **TikTok-Titel:** Repeater oder Access Point?
+- **YouTube-Titel:** Repeater oder Access Point – was ist der Unterschied? #shorts
 - **Caption:**
 
 ```text
-Dein Repeater halbiert dein WLAN?
+Repeater oder Access Point – was ist der Unterschied? 🤔
 
-Viele Repeater müssen jede Übertragung zweimal funken: einmal zum Router, einmal zu dir. Ein Access Point mit Kabel hat dieses Problem nicht. Wo kein Kabel geht, planen wir Mesh so, dass es trotzdem schnell bleibt.
+Ein Repeater holt sich das WLAN per Funk und gibt nur weiter, was bei ihm ankommt – darum steht er da, wo der Router gerade noch reicht. Ein Access Point hängt am Kabel, genau da, wo du WLAN brauchst. Und Access Points arbeiten zusammen: überall ein WLAN, dein Handy wechselt automatisch zum nächsten, Gäste bleiben in ihrem eigenen Netz.
 
-👉 Beratung & Installation in Leer und Ostfriesland: netsecure.media (Link in Bio)
+👉 WLAN-Planung in Leer und Ostfriesland: netsecure.media (Link in Bio)
 
-#NetSecureMedia #UniFi #Ubiquiti #Netzwerktechnik #WLAN #Ostfriesland #Leer #Mesh #Heimnetz
+#NetSecureMedia #WLAN #AccessPoint #Repeater #Netzwerktechnik #Ostfriesland #Leer #Heimnetz
 ```
 
 #### Fr 18.12.2026 · TD-10 · Weihnachten gerettet
