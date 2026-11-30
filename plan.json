@@ -452,18 +452,22 @@
   "series": "Event-Netz",
   "title": "Internet auf der grünen Wiese",
   "status": "Eingeplant",
-  "hook": "Event auf der grünen Wiese. Kein Internet weit und breit.",
+  "hook": "Tausende Menschen auf einer Wiese – und keiner kommt ins Netz.",
   "voice": [
-   "Event auf der grünen Wiese – und kein Internet weit und breit?",
-   "Wir bringen die Basiseinheit mit: Gateway mit Firewall, 5G-Router und WLAN-Access-Point.",
-   "Alles vorkonfiguriert. Aufstellen, einschalten, online.",
-   "Internet für dein Event – auch auf der grünen Wiese."
+   "Tausende Menschen auf einer Wiese – und keiner kommt ins Netz.",
+   "Wenn alle gleichzeitig online wollen, ist das Mobilfunknetz schnell überlastet: keine Kartenzahlung, keine Posts.",
+   "Wir planen das Netz für dein Event und bauen es vor Ort auf – mit der passenden Technik und in Absprache mit den Netzbetreibern.",
+   "WLAN für alle, die dort arbeiten – und auf Wunsch auch für deine Besucher.",
+   "Denn wer posten kann, teilt dein Event – die beste Werbung fürs nächste Jahr.",
+   "NetSecure.Media. (geflüstert) Technik, die funktioniert."
   ],
   "scenes": [
-   "Hook-Text auf dunklem Grund, Wiese als Linie",
-   "Basiseinheit baut sich auf: 5G → Gateway → Access Point",
-   "WLAN-Wellen breiten sich aus, Geräte (Kasse, Handy, Kamera) gehen online",
-   "Endkarte NetSecure.Media"
+   "Festivalgelände bei Nacht, Bühne, Tausende Menschen mit Handys",
+   "Mobilfunkzelle überlastet, Handys rot: keine Kartenzahlung, keine Posts",
+   "Aufbau vor Ort: Masten mit Access Points, Kabel zum Technik-Koffer, Absprache Netzbetreiber",
+   "Team-WLAN und Besucher-WLAN, Handys grün",
+   "Likes und Shares steigen auf: Reichweite fürs nächste Jahr",
+   "Endkarte (Logo beim Namen, Slogan geflüstert)"
   ],
   "assets": "Keine, komplett animiert",
   "id": "NSM-01",
@@ -471,16 +475,16 @@
   "date": "2026-12-01",
   "weekday": "Di",
   "time": "10:00",
-  "hashtags": "#NetSecureMedia #EventWLAN #Veranstaltungstechnik #Eventtechnik #UniFi #Ostfriesland #Festival #OpenAir #5G",
+  "hashtags": "#NetSecureMedia #EventWLAN #Veranstaltungstechnik #Eventtechnik #Festival #OpenAir #Ostfriesland #UniFi",
   "platforms": [
    "Instagram Reel",
    "TikTok",
    "YouTube Short"
   ],
-  "note": "Am 30.11.2026 komplett neu gebaut (erster Entwurf verworfen). NetSecure Punkt Media gesprochen, Slogan am Ende geflüstert.",
-  "caption": "Event auf der grünen Wiese. Kein Internet weit und breit.\n\nWir bringen die Basiseinheit mit: Gateway mit Firewall, 5G-Router und WLAN-Access-Point. Alles vorkonfiguriert. Aufstellen, einschalten, online. Internet für dein Event – auch auf der grünen Wiese.\n\n👉 Event-Netz anfragen: netsecure.media (Link in Bio)\n\n#NetSecureMedia #EventWLAN #Veranstaltungstechnik #Eventtechnik #UniFi #Ostfriesland #Festival #OpenAir #5G",
-  "tt_title": "Internet auf der grünen Wiese",
-  "yt_title": "Event auf der grünen Wiese. Kein Internet weit und breit. #shorts",
+  "note": "Am 30.11.2026 zweimal gebaut: Version 1 (Basiseinheit im Koffer) auf Dominiks Hinweis ersetzt – wir bauen vor Ort auf, Thema Überlastung bei Tausenden Besuchern, WLAN für Team und Gäste, Social-Media-Reichweite als Nutzen; realistischere Festival-Szene. Wichtiges Akquise-Video.",
+  "caption": "Tausende Menschen auf einer Wiese – und keiner kommt ins Netz? 📵\n\nWenn alle gleichzeitig online wollen, ist das Mobilfunknetz schnell überlastet: keine Kartenzahlung, keine Posts. Wir planen das Netz für dein Event und bauen es vor Ort auf – mit der passenden Technik und in Absprache mit den Netzbetreibern. WLAN für alle, die dort arbeiten, und auf Wunsch auch für deine Besucher.\n\nDenn wer posten kann, teilt dein Event – die beste Werbung fürs nächste Jahr.\n\n👉 Event-Netz anfragen: netsecure.media (Link in Bio)\n\n#NetSecureMedia #EventWLAN #Veranstaltungstechnik #Eventtechnik #Festival #OpenAir #Ostfriesland #UniFi",
+  "tt_title": "Tausende Menschen. Kein Netz.",
+  "yt_title": "Tausende Menschen auf einer Wiese – und keiner kommt ins Netz? #shorts",
   "filename": "NSM-01_Internet-auf-der-gruenen-Wiese.mp4",
   "file": "videos/2_eingeplant/NSM-01_Internet-auf-der-gruenen-Wiese.mp4"
  },

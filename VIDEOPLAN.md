@@ -472,31 +472,37 @@ Bühne vorn bekommt Folie und Redezeit, die Seitenbühne die Notizen, der Regiep
 
 - **Marke:** NetSecure.Media · **Serie:** Event-Netz · **Status:** Eingeplant
 - **Dateiname:** `NSM-01_Internet-auf-der-gruenen-Wiese.mp4` (liegt in `videos/2_eingeplant/`)
-- **Hook (erstes Bild):** Event auf der grünen Wiese. Kein Internet weit und breit.
-- **Hinweis:** Am 30.11.2026 komplett neu gebaut (erster Entwurf verworfen). NetSecure Punkt Media gesprochen, Slogan am Ende geflüstert.
+- **Hook (erstes Bild):** Tausende Menschen auf einer Wiese – und keiner kommt ins Netz.
+- **Hinweis:** Am 30.11.2026 zweimal gebaut: Version 1 (Basiseinheit im Koffer) auf Dominiks Hinweis ersetzt – wir bauen vor Ort auf, Thema Überlastung bei Tausenden Besuchern, WLAN für Team und Gäste, Social-Media-Reichweite als Nutzen; realistischere Festival-Szene. Wichtiges Akquise-Video.
 - **Material:** Keine, komplett animiert
 - **Sprechertext / Untertitel:**
-  1. Event auf der grünen Wiese – und kein Internet weit und breit?
-  2. Wir bringen die Basiseinheit mit: Gateway mit Firewall, 5G-Router und WLAN-Access-Point.
-  3. Alles vorkonfiguriert. Aufstellen, einschalten, online.
-  4. Internet für dein Event – auch auf der grünen Wiese.
+  1. Tausende Menschen auf einer Wiese – und keiner kommt ins Netz.
+  2. Wenn alle gleichzeitig online wollen, ist das Mobilfunknetz schnell überlastet: keine Kartenzahlung, keine Posts.
+  3. Wir planen das Netz für dein Event und bauen es vor Ort auf – mit der passenden Technik und in Absprache mit den Netzbetreibern.
+  4. WLAN für alle, die dort arbeiten – und auf Wunsch auch für deine Besucher.
+  5. Denn wer posten kann, teilt dein Event – die beste Werbung fürs nächste Jahr.
+  6. NetSecure.Media. (geflüstert) Technik, die funktioniert.
 - **Szenen:**
-  - Hook-Text auf dunklem Grund, Wiese als Linie
-  - Basiseinheit baut sich auf: 5G → Gateway → Access Point
-  - WLAN-Wellen breiten sich aus, Geräte (Kasse, Handy, Kamera) gehen online
-  - Endkarte NetSecure.Media
-- **TikTok-Titel:** Internet auf der grünen Wiese
-- **YouTube-Titel:** Event auf der grünen Wiese. Kein Internet weit und breit. #shorts
+  - Festivalgelände bei Nacht, Bühne, Tausende Menschen mit Handys
+  - Mobilfunkzelle überlastet, Handys rot: keine Kartenzahlung, keine Posts
+  - Aufbau vor Ort: Masten mit Access Points, Kabel zum Technik-Koffer, Absprache Netzbetreiber
+  - Team-WLAN und Besucher-WLAN, Handys grün
+  - Likes und Shares steigen auf: Reichweite fürs nächste Jahr
+  - Endkarte (Logo beim Namen, Slogan geflüstert)
+- **TikTok-Titel:** Tausende Menschen. Kein Netz.
+- **YouTube-Titel:** Tausende Menschen auf einer Wiese – und keiner kommt ins Netz? #shorts
 - **Caption:**
 
 ```text
-Event auf der grünen Wiese. Kein Internet weit und breit.
+Tausende Menschen auf einer Wiese – und keiner kommt ins Netz? 📵
 
-Wir bringen die Basiseinheit mit: Gateway mit Firewall, 5G-Router und WLAN-Access-Point. Alles vorkonfiguriert. Aufstellen, einschalten, online. Internet für dein Event – auch auf der grünen Wiese.
+Wenn alle gleichzeitig online wollen, ist das Mobilfunknetz schnell überlastet: keine Kartenzahlung, keine Posts. Wir planen das Netz für dein Event und bauen es vor Ort auf – mit der passenden Technik und in Absprache mit den Netzbetreibern. WLAN für alle, die dort arbeiten, und auf Wunsch auch für deine Besucher.
+
+Denn wer posten kann, teilt dein Event – die beste Werbung fürs nächste Jahr.
 
 👉 Event-Netz anfragen: netsecure.media (Link in Bio)
 
-#NetSecureMedia #EventWLAN #Veranstaltungstechnik #Eventtechnik #UniFi #Ostfriesland #Festival #OpenAir #5G
+#NetSecureMedia #EventWLAN #Veranstaltungstechnik #Eventtechnik #Festival #OpenAir #Ostfriesland #UniFi
 ```
 
 #### Fr 04.12.2026 · TD-04 · Spindelmutter für Bambu Lab H2D
