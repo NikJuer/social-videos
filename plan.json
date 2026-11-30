@@ -531,15 +531,16 @@
   "hook": "Bagger trifft Leitung. Dein Laden ist offline.",
   "voice": [
    "Bagger trifft Leitung – und dein Laden ist offline.",
-   "Mit einem UniFi-5G-Backup springt das Mobilfunknetz automatisch ein.",
+   "Mit unserem professionellen Ausfallschutz übernimmt automatisch eine zweite Verbindung.",
    "Kasse, Telefon und Kartenzahlung laufen einfach weiter.",
-   "Wenn die Leitung zurück ist, wechselt alles von selbst zurück.",
+   "Und wenn die Leitung zurück ist, wechselt alles von selbst zurück.",
    "NetSecure.Media. (geflüstert) Technik, die funktioniert."
   ],
   "scenes": [
-   "Bagger, Kabel reißt, Status rot",
-   "5G-Gerät leuchtet, Status gelb → grün",
-   "Kasse: Zahlung erfolgreich",
+   "Bagger trifft Leitung, Laden offline",
+   "Professioneller Ausfallschutz übernimmt",
+   "Kasse, Telefon, Kartenzahlung laufen weiter",
+   "Leitung zurück, Ausfallschutz wieder in Bereitschaft",
    "Endkarte"
   ],
   "assets": "Keine",
@@ -548,18 +549,18 @@
   "date": "2026-12-08",
   "weekday": "Di",
   "time": "10:00",
-  "hashtags": "#NetSecureMedia #UniFi #Ubiquiti #Netzwerktechnik #WLAN #Ostfriesland #Leer #5G #Ausfallsicherheit #Einzelhandel",
+  "hashtags": "#NetSecureMedia #Ausfallsicherheit #Einzelhandel #Kartenzahlung #ITService #Netzwerktechnik #Ostfriesland #Leer",
   "platforms": [
    "Instagram Reel",
    "TikTok",
    "YouTube Short"
   ],
-  "caption": "Bagger trifft Leitung. Dein Laden ist offline.\n\nMit einem 5G-Backup von UniFi springt das Mobilfunknetz automatisch ein. Kasse, Telefon und Kartenzahlung laufen einfach weiter. Wenn die Leitung zurück ist, wechselt alles von selbst zurück.\n\n👉 Beratung & Installation in Leer und Ostfriesland: netsecure.media (Link in Bio)\n\n#NetSecureMedia #UniFi #Ubiquiti #Netzwerktechnik #WLAN #Ostfriesland #Leer #5G #Ausfallsicherheit #Einzelhandel",
+  "caption": "Bagger trifft Leitung. Dein Laden ist offline.\n\nMit unserem professionellen Ausfallschutz übernimmt automatisch eine zweite Verbindung. Kasse, Telefon und Kartenzahlung laufen einfach weiter. Und wenn die Leitung zurück ist, wechselt alles von selbst zurück.\n\n👉 Ausfallschutz anfragen: netsecure.media (Link in Bio)\n\n#NetSecureMedia #Ausfallsicherheit #Einzelhandel #Kartenzahlung #ITService #Netzwerktechnik #Ostfriesland #Leer",
   "tt_title": "Internet weg? Die Kasse merkt es nicht.",
   "yt_title": "Bagger trifft Leitung. Dein Laden ist offline. #shorts",
   "filename": "NSM-13_Internet-weg-Die-Kasse-merkt.mp4",
   "file": "videos/2_eingeplant/NSM-13_Internet-weg-Die-Kasse-merkt.mp4",
-  "note": "„UniFi 5G Backup“ ist kein exakter Produktname, daher allgemein formuliert (5G-Backup von UniFi)."
+  "note": "Auf Dominiks Wunsch keine Produkt- oder Technikbezeichnung (kein „UniFi“, kein „5G-Backup“) – sonst richten Kunden es selbst ein. Stattdessen „professioneller Ausfallschutz“ als unsere Leistung."
  },
  {
   "series": "Saison",

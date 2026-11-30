@@ -543,18 +543,19 @@ Eigenkonstruktion, kein Originalteil von Bambu Lab.
 - **Marke:** NetSecure.Media · **Serie:** UniFi erklärt · **Status:** Eingeplant
 - **Dateiname:** `NSM-13_Internet-weg-Die-Kasse-merkt.mp4` (liegt in `videos/2_eingeplant/`)
 - **Hook (erstes Bild):** Bagger trifft Leitung. Dein Laden ist offline.
-- **Hinweis:** „UniFi 5G Backup“ ist kein exakter Produktname, daher allgemein formuliert (5G-Backup von UniFi).
+- **Hinweis:** Auf Dominiks Wunsch keine Produkt- oder Technikbezeichnung (kein „UniFi“, kein „5G-Backup“) – sonst richten Kunden es selbst ein. Stattdessen „professioneller Ausfallschutz“ als unsere Leistung.
 - **Material:** Keine
 - **Sprechertext / Untertitel:**
   1. Bagger trifft Leitung – und dein Laden ist offline.
-  2. Mit einem UniFi-5G-Backup springt das Mobilfunknetz automatisch ein.
+  2. Mit unserem professionellen Ausfallschutz übernimmt automatisch eine zweite Verbindung.
   3. Kasse, Telefon und Kartenzahlung laufen einfach weiter.
-  4. Wenn die Leitung zurück ist, wechselt alles von selbst zurück.
+  4. Und wenn die Leitung zurück ist, wechselt alles von selbst zurück.
   5. NetSecure.Media. (geflüstert) Technik, die funktioniert.
 - **Szenen:**
-  - Bagger, Kabel reißt, Status rot
-  - 5G-Gerät leuchtet, Status gelb → grün
-  - Kasse: Zahlung erfolgreich
+  - Bagger trifft Leitung, Laden offline
+  - Professioneller Ausfallschutz übernimmt
+  - Kasse, Telefon, Kartenzahlung laufen weiter
+  - Leitung zurück, Ausfallschutz wieder in Bereitschaft
   - Endkarte
 - **TikTok-Titel:** Internet weg? Die Kasse merkt es nicht.
 - **YouTube-Titel:** Bagger trifft Leitung. Dein Laden ist offline. #shorts
@@ -563,11 +564,11 @@ Eigenkonstruktion, kein Originalteil von Bambu Lab.
 ```text
 Bagger trifft Leitung. Dein Laden ist offline.
 
-Mit einem 5G-Backup von UniFi springt das Mobilfunknetz automatisch ein. Kasse, Telefon und Kartenzahlung laufen einfach weiter. Wenn die Leitung zurück ist, wechselt alles von selbst zurück.
+Mit unserem professionellen Ausfallschutz übernimmt automatisch eine zweite Verbindung. Kasse, Telefon und Kartenzahlung laufen einfach weiter. Und wenn die Leitung zurück ist, wechselt alles von selbst zurück.
 
-👉 Beratung & Installation in Leer und Ostfriesland: netsecure.media (Link in Bio)
+👉 Ausfallschutz anfragen: netsecure.media (Link in Bio)
 
-#NetSecureMedia #UniFi #Ubiquiti #Netzwerktechnik #WLAN #Ostfriesland #Leer #5G #Ausfallsicherheit #Einzelhandel
+#NetSecureMedia #Ausfallsicherheit #Einzelhandel #Kartenzahlung #ITService #Netzwerktechnik #Ostfriesland #Leer
 ```
 
 #### Fr 11.12.2026 · SD-11 · Die Weihnachtsrede läuft zu lang
