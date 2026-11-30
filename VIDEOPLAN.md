@@ -27,7 +27,7 @@ Stand: 30.11.2026
 | Mo 30.11.2026 | SD-05 | StageDisplay | Ein Rechner, drei Bühnenmonitore | Eingeplant | `SD-05_Ein-Rechner-drei-Buehnenmonitore.mp4` |
 | Di 01.12.2026 | NSM-01 | NetSecure.Media | Internet auf der grünen Wiese | Eingeplant | `NSM-01_Internet-auf-der-gruenen-Wiese.mp4` |
 | Fr 04.12.2026 | TD-04 | TechnikDruck | Spindelmutter für Bambu Lab H2D | Eingeplant | `TD-04_Spindelmutter-fuer-Bambu-Lab-H2D.mp4` |
-| Di 08.12.2026 | NSM-13 | NetSecure.Media | Internet weg? Die Kasse merkt es nicht. | Offen | `NSM-13_Internet-weg-Die-Kasse-merkt.mp4` |
+| Di 08.12.2026 | NSM-13 | NetSecure.Media | Internet weg? Die Kasse merkt es nicht. | Eingeplant | `NSM-13_Internet-weg-Die-Kasse-merkt.mp4` |
 | Fr 11.12.2026 | SD-11 | StageDisplay | Die Weihnachtsrede läuft zu lang | Offen | `SD-11_Die-Weihnachtsrede-laeuft-zu-lang.mp4` |
 | Di 15.12.2026 | NSM-08 | NetSecure.Media | Warum Repeater bremsen | Offen | `NSM-08_Warum-Repeater-bremsen.mp4` |
 | Fr 18.12.2026 | TD-10 | TechnikDruck | Weihnachten gerettet | Offen | `TD-10_Weihnachten-gerettet.mp4` |
@@ -540,15 +540,17 @@ Eigenkonstruktion, kein Originalteil von Bambu Lab.
 
 #### Di 08.12.2026 · NSM-13 · Internet weg? Die Kasse merkt es nicht.
 
-- **Marke:** NetSecure.Media · **Serie:** UniFi erklärt · **Status:** Offen
-- **Dateiname:** `NSM-13_Internet-weg-Die-Kasse-merkt.mp4`
+- **Marke:** NetSecure.Media · **Serie:** UniFi erklärt · **Status:** Eingeplant
+- **Dateiname:** `NSM-13_Internet-weg-Die-Kasse-merkt.mp4` (liegt in `videos/2_eingeplant/`)
 - **Hook (erstes Bild):** Bagger trifft Leitung. Dein Laden ist offline.
+- **Hinweis:** „UniFi 5G Backup“ ist kein exakter Produktname, daher allgemein formuliert (5G-Backup von UniFi).
 - **Material:** Keine
 - **Sprechertext / Untertitel:**
   1. Bagger trifft Leitung – und dein Laden ist offline.
-  2. Mit einem UniFi 5G Backup springt das Mobilfunknetz automatisch ein.
+  2. Mit einem UniFi-5G-Backup springt das Mobilfunknetz automatisch ein.
   3. Kasse, Telefon und Kartenzahlung laufen einfach weiter.
   4. Wenn die Leitung zurück ist, wechselt alles von selbst zurück.
+  5. NetSecure.Media. (geflüstert) Technik, die funktioniert.
 - **Szenen:**
   - Bagger, Kabel reißt, Status rot
   - 5G-Gerät leuchtet, Status gelb → grün
@@ -561,7 +563,7 @@ Eigenkonstruktion, kein Originalteil von Bambu Lab.
 ```text
 Bagger trifft Leitung. Dein Laden ist offline.
 
-Mit einem UniFi 5G Backup springt das Mobilfunknetz automatisch ein. Kasse, Telefon und Kartenzahlung laufen einfach weiter. Wenn die Leitung zurück ist, wechselt alles von selbst zurück.
+Mit einem 5G-Backup von UniFi springt das Mobilfunknetz automatisch ein. Kasse, Telefon und Kartenzahlung laufen einfach weiter. Wenn die Leitung zurück ist, wechselt alles von selbst zurück.
 
 👉 Beratung & Installation in Leer und Ostfriesland: netsecure.media (Link in Bio)
 
