@@ -603,17 +603,25 @@
   "hook": "Repeater oder Access Point – was ist der Unterschied?",
   "voice": [
    "Repeater oder Access Point – was ist der Unterschied?",
-   "Ein Repeater holt sich das WLAN per Funk und gibt nur weiter, was bei ihm ankommt.",
-   "Darum steht er da, wo der Router gerade noch reicht.",
-   "Ein Access Point hängt am Kabel – genau da, wo du WLAN brauchst.",
-   "Und Access Points arbeiten zusammen: überall ein WLAN, dein Handy wechselt automatisch zum nächsten, Gäste bleiben in ihrem eigenen Netz.",
+   "Ein Repeater ist günstig und schnell eingesteckt.",
+   "Aber er sitzt an der Steckdose: unten, an der Wand, oft hinter Möbeln.",
+   "Selbst oben auf dem Schrank strahlt er nicht gleichmäßig.",
+   "Ein Access Point hängt an der Decke und ist genau dafür gebaut: Er verteilt das WLAN von oben über den ganzen Raum.",
+   "Das lohnt sich schon im Einfamilienhaus.",
+   "Strom und Daten kommen über ein Kabel.",
+   "Mehrere Access Points ergeben ein abgestimmtes WLAN – mit getrennten Netzen für Gäste und Kameras.",
+   "Wir planen, bauen ein und behalten alles aus der Ferne im Blick.",
    "NetSecure.Media. (geflüstert) Technik, die funktioniert."
   ],
   "scenes": [
    "Repeater (Steckdose) vs. Access Point (Decke)",
-   "Grundriss: Repeater am Rand der Router-Reichweite, gibt nur 2 von 4 Balken weiter",
-   "Access Point per Kabel im Büro, volle Balken",
-   "Drei APs, ein WLAN-Name, Handy wechselt, Gäste-WLAN getrennt",
+   "Wohnzimmer im Schnitt: Repeater unten an der Steckdose hinter dem Sofa, Funkfeld mit Schatten, Handy am Esstisch 1 Balken, Linie 1,5 m",
+   "Repeater oben auf dem Schrank: besser, aber ungleichmäßig, 2 Balken, Hinweis „schwach“",
+   "Access Point an der Decke: gleichmäßiges Funkfeld, 4 Balken",
+   "Herauszoomen: ganzes Einfamilienhaus, Obergeschoss noch schwach",
+   "Ein Kabel vom Switch zum AP (Strom + Daten)",
+   "Zweiter AP im Obergeschoss, „Ein WLAN im ganzen Haus“, getrennte Netze Familie / Gäste / Kameras",
+   "Planen – Einbauen – Im Blick behalten",
    "Endkarte"
   ],
   "assets": "Keine",
@@ -622,18 +630,18 @@
   "date": "2026-12-15",
   "weekday": "Di",
   "time": "10:00",
-  "hashtags": "#NetSecureMedia #WLAN #AccessPoint #Repeater #Netzwerktechnik #Ostfriesland #Leer #Heimnetz",
+  "hashtags": "#NetSecureMedia #WLAN #AccessPoint #Repeater #Netzwerktechnik #Ostfriesland #Leer #Heimnetz #Einfamilienhaus",
   "platforms": [
    "Instagram Reel",
    "TikTok",
    "YouTube Short"
   ],
-  "caption": "Repeater oder Access Point – was ist der Unterschied? 🤔\n\nEin Repeater holt sich das WLAN per Funk und gibt nur weiter, was bei ihm ankommt – darum steht er da, wo der Router gerade noch reicht. Ein Access Point hängt am Kabel, genau da, wo du WLAN brauchst. Und Access Points arbeiten zusammen: überall ein WLAN, dein Handy wechselt automatisch zum nächsten, Gäste bleiben in ihrem eigenen Netz.\n\n👉 WLAN-Planung in Leer und Ostfriesland: netsecure.media (Link in Bio)\n\n#NetSecureMedia #WLAN #AccessPoint #Repeater #Netzwerktechnik #Ostfriesland #Leer #Heimnetz",
+  "caption": "Repeater oder Access Point – was ist der Unterschied? 🤔\n\nEin Repeater ist günstig und schnell eingesteckt. Aber er sitzt an der Steckdose: unten, an der Wand, oft hinter Möbeln – und selbst oben auf dem Schrank strahlt er nicht gleichmäßig.\n\nEin Access Point hängt an der Decke und ist genau dafür gebaut: Er verteilt das WLAN von oben über den ganzen Raum. Das lohnt sich schon im Einfamilienhaus. Strom und Daten kommen über ein Kabel, mehrere Access Points ergeben ein abgestimmtes WLAN – mit getrennten Netzen für Gäste und Kameras.\n\nWir planen, bauen ein und behalten alles aus der Ferne im Blick.\n\n👉 WLAN-Planung in Leer und Ostfriesland: netsecure.media (Link in Bio)\n\n#NetSecureMedia #WLAN #AccessPoint #Repeater #Netzwerktechnik #Ostfriesland #Leer #Heimnetz #Einfamilienhaus",
   "tt_title": "Repeater oder Access Point?",
   "yt_title": "Repeater oder Access Point – was ist der Unterschied? #shorts",
   "filename": "NSM-08_Repeater-oder-Access-Point.mp4",
   "file": "videos/2_eingeplant/NSM-08_Repeater-oder-Access-Point.mp4",
-  "note": "Auf Dominiks Hinweis neu: nicht „halbiert dein WLAN“ (falsch pauschal), sondern der echte Unterschied – Anbindung, Platzierung, Zusammenspiel (ein WLAN, Roaming, Gästenetz)."
+  "note": "Zweite Überarbeitung auf Dominiks Hinweis: „Funk vs. Kabel“ ist nicht der Unterschied (Repeater gibt es auch mit LAN). Jetzt: Position und Bauform (Steckdose unten/hinter Möbeln, selbst auf dem Schrank ungleichmäßig, AP für die Decke gebaut), lohnt sich schon im Einfamilienhaus, PoE, mehrere APs als ein WLAN, getrennte Netze, Planung/Einbau/Fernwartung durch uns."
  },
  {
   "series": "Saison",

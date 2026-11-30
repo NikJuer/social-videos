@@ -605,20 +605,28 @@ Mit der Redezeit-Anzeige von StageDisplay Regie sieht er, wann es Zeit fürs Buf
 - **Marke:** NetSecure.Media · **Serie:** UniFi erklärt · **Status:** Eingeplant
 - **Dateiname:** `NSM-08_Repeater-oder-Access-Point.mp4` (liegt in `videos/2_eingeplant/`)
 - **Hook (erstes Bild):** Repeater oder Access Point – was ist der Unterschied?
-- **Hinweis:** Auf Dominiks Hinweis neu: nicht „halbiert dein WLAN“ (falsch pauschal), sondern der echte Unterschied – Anbindung, Platzierung, Zusammenspiel (ein WLAN, Roaming, Gästenetz).
+- **Hinweis:** Zweite Überarbeitung auf Dominiks Hinweis: „Funk vs. Kabel“ ist nicht der Unterschied (Repeater gibt es auch mit LAN). Jetzt: Position und Bauform (Steckdose unten/hinter Möbeln, selbst auf dem Schrank ungleichmäßig, AP für die Decke gebaut), lohnt sich schon im Einfamilienhaus, PoE, mehrere APs als ein WLAN, getrennte Netze, Planung/Einbau/Fernwartung durch uns.
 - **Material:** Keine
 - **Sprechertext / Untertitel:**
   1. Repeater oder Access Point – was ist der Unterschied?
-  2. Ein Repeater holt sich das WLAN per Funk und gibt nur weiter, was bei ihm ankommt.
-  3. Darum steht er da, wo der Router gerade noch reicht.
-  4. Ein Access Point hängt am Kabel – genau da, wo du WLAN brauchst.
-  5. Und Access Points arbeiten zusammen: überall ein WLAN, dein Handy wechselt automatisch zum nächsten, Gäste bleiben in ihrem eigenen Netz.
-  6. NetSecure.Media. (geflüstert) Technik, die funktioniert.
+  2. Ein Repeater ist günstig und schnell eingesteckt.
+  3. Aber er sitzt an der Steckdose: unten, an der Wand, oft hinter Möbeln.
+  4. Selbst oben auf dem Schrank strahlt er nicht gleichmäßig.
+  5. Ein Access Point hängt an der Decke und ist genau dafür gebaut: Er verteilt das WLAN von oben über den ganzen Raum.
+  6. Das lohnt sich schon im Einfamilienhaus.
+  7. Strom und Daten kommen über ein Kabel.
+  8. Mehrere Access Points ergeben ein abgestimmtes WLAN – mit getrennten Netzen für Gäste und Kameras.
+  9. Wir planen, bauen ein und behalten alles aus der Ferne im Blick.
+  10. NetSecure.Media. (geflüstert) Technik, die funktioniert.
 - **Szenen:**
   - Repeater (Steckdose) vs. Access Point (Decke)
-  - Grundriss: Repeater am Rand der Router-Reichweite, gibt nur 2 von 4 Balken weiter
-  - Access Point per Kabel im Büro, volle Balken
-  - Drei APs, ein WLAN-Name, Handy wechselt, Gäste-WLAN getrennt
+  - Wohnzimmer im Schnitt: Repeater unten an der Steckdose hinter dem Sofa, Funkfeld mit Schatten, Handy am Esstisch 1 Balken, Linie 1,5 m
+  - Repeater oben auf dem Schrank: besser, aber ungleichmäßig, 2 Balken, Hinweis „schwach“
+  - Access Point an der Decke: gleichmäßiges Funkfeld, 4 Balken
+  - Herauszoomen: ganzes Einfamilienhaus, Obergeschoss noch schwach
+  - Ein Kabel vom Switch zum AP (Strom + Daten)
+  - Zweiter AP im Obergeschoss, „Ein WLAN im ganzen Haus“, getrennte Netze Familie / Gäste / Kameras
+  - Planen – Einbauen – Im Blick behalten
   - Endkarte
 - **TikTok-Titel:** Repeater oder Access Point?
 - **YouTube-Titel:** Repeater oder Access Point – was ist der Unterschied? #shorts
@@ -627,11 +635,15 @@ Mit der Redezeit-Anzeige von StageDisplay Regie sieht er, wann es Zeit fürs Buf
 ```text
 Repeater oder Access Point – was ist der Unterschied? 🤔
 
-Ein Repeater holt sich das WLAN per Funk und gibt nur weiter, was bei ihm ankommt – darum steht er da, wo der Router gerade noch reicht. Ein Access Point hängt am Kabel, genau da, wo du WLAN brauchst. Und Access Points arbeiten zusammen: überall ein WLAN, dein Handy wechselt automatisch zum nächsten, Gäste bleiben in ihrem eigenen Netz.
+Ein Repeater ist günstig und schnell eingesteckt. Aber er sitzt an der Steckdose: unten, an der Wand, oft hinter Möbeln – und selbst oben auf dem Schrank strahlt er nicht gleichmäßig.
+
+Ein Access Point hängt an der Decke und ist genau dafür gebaut: Er verteilt das WLAN von oben über den ganzen Raum. Das lohnt sich schon im Einfamilienhaus. Strom und Daten kommen über ein Kabel, mehrere Access Points ergeben ein abgestimmtes WLAN – mit getrennten Netzen für Gäste und Kameras.
+
+Wir planen, bauen ein und behalten alles aus der Ferne im Blick.
 
 👉 WLAN-Planung in Leer und Ostfriesland: netsecure.media (Link in Bio)
 
-#NetSecureMedia #WLAN #AccessPoint #Repeater #Netzwerktechnik #Ostfriesland #Leer #Heimnetz
+#NetSecureMedia #WLAN #AccessPoint #Repeater #Netzwerktechnik #Ostfriesland #Leer #Heimnetz #Einfamilienhaus
 ```
 
 #### Fr 18.12.2026 · TD-10 · Weihnachten gerettet
